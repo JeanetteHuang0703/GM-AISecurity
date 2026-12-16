@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "kind": "daily",
+  "note": "按北京时间2026年12月15日公开或实质更新归档。微软IIS漏洞相关报道的原文时间为12月14日23:25 UTC，即北京时间12月15日07:25；同一漏洞的荷兰NCSC更新也标注12月15日。把这两项作为同一轮漏洞利用扩大的跟进合并，避免重复计数。研究与安全厂商统计均说明证据边界。",
+  "items": [
+    {
+      "id": "2026-12-15-01",
+      "date": "2026-12-15",
+      "rank": 1,
+      "title": "微软 IIS 漏洞利用扩及美国政府系统，荷兰 NCSC 确认自传播蠕虫",
+      "tags": [
+        "cybersecurity",
+        "distributed-systems",
+        "ai-security"
+      ],
+      "keywords": [
+        "IIS 远程执行",
+        "政府系统",
+        "蠕虫传播"
+      ],
+      "focus": "同一未授权远程代码执行漏洞从扫描和单机入侵演变为蠕虫借已攻陷服务器继续攻击；具体受害机构和总体影响仍未完全确认。",
+      "sourceNote": "AP于2026年12月14日23:25 UTC（北京时间12月15日07:25）报道，依据SOCRadar、Hudson Rock与Infrawatch的研究；Infrawatch称约13小时内访问80余台美国政府服务器，SOCRadar称在30多个州发现系统被访问迹象。美国专利商标局称其遭遇的尝试未成功且影响有限，攻击者身份及完整受害名单未公开。荷兰国家网络安全中心（NCSC-NL）12月15日更新称CVE-2026-142748遭大规模利用，并观察到会从已感染系统继续发起攻击的NemesIIS蠕虫；以上为研究机构观测及政府机构通报，服务器数不等于均已确认数据失窃。",
+      "sources": [
+        {
+          "name": "Associated Press：美国政府系统遭微软漏洞攻击的调查",
+          "url": "https://apnews.com/article/government-agency-cyberattacks-microsoft-ai-exploitation-328dbee8ec8a46c53768edc0348f1936"
+        },
+        {
+          "name": "荷兰 NCSC-NL：NemesIIS 漏洞利用更新",
+          "url": "https://www.ncsc.nl/en/alerts/update-active-exploitation-of-a-vulnerability-in-microsoft-net-framework-nemesiis"
+        },
+        {
+          "name": "Microsoft MSRC：CVE-2026-142748",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+        }
+      ],
+      "summary": "多家安全公司报告称，攻击者利用微软 IIS／ASP.NET 的 CVE-2026-142748 攻击美国联邦、州和地方政府系统；荷兰NCSC-NL在12月15日进一步确认该漏洞遭大规模利用，并发现蠕虫会从已感染服务器继续发起攻击。Infrawatch称约13小时内访问了80余台政府服务器，SOCRadar在30多个州发现系统被访问迹象；但受害者尚未完整公布，部分尝试未成功，攻击范围和数据影响不能按服务器数直接推定。",
+      "impact": "判断：互联网暴露的 IIS 服务器可能成为快速横向扩散入口；机构除立即安装适用补丁并重启外，还应排查既有入侵、轮换机器密钥和凭据，旧版无补丁系统应隔离评估。公开证据显示存在蠕虫和政府系统攻击，但不足以证明所有被计数服务器均被完全控制。",
+      "researchApplications": "可研究蠕虫在异构分布式服务中的传播边界、补丁和重启状态的集中验证、被攻陷节点的凭据轮换与横向移动检测。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "间接关联分布式系统安全：事件展示了互联网服务节点被攻陷后可转化为后续攻击源，但公开报告没有揭示区块链协议或LLM agent参与攻击的确证。"
+      },
+      "previous": {
+        "ids": [
+          "2026-12-14-07"
+        ],
+        "note": "12月14日已记录Etherscan通报其部分服务器出现同一批Microsoft IIS漏洞利用迹象；本期新增美国政府系统遭攻击的多家厂商观测，以及NCSC确认蠕虫可从已感染服务器继续传播。"
+      }
+    },
+    {
+      "id": "2026-12-15-02",
+      "date": "2026-12-15",
+      "rank": 2,
+      "title": "16 个伪装 Solidity 工具的 Open VSX 扩展借以太坊合约下发恶意软件",
+      "tags": [
+        "supply-chain",
+        "blockchain",
+        "smart-contracts",
+        "cybersecurity"
+      ],
+      "keywords": [
+        "扩展供应链",
+        "链上 C2",
+        "开发者凭据"
+      ],
+      "focus": "恶意扩展把智能合约用作可动态更改的命令地址来源，令开发工具供应链攻击更难依靠封锁单一域名处置。",
+      "sourceNote": "最早发布机构为Palo Alto Networks旗下Unit 42，报告于2026年12月15日公开，未标注精确时刻；研究团队称调查始于2026年4月。其技术分析和恶意扩展样本为一手威胁情报，扩展被移除前累计超过20万次安装，但Unit 42认为下载量可能由自动化流量虚增，并非可信用户数。",
+      "sources": [
+        {
+          "name": "Unit 42：Blockchain-Powered Malware—16 个 Open VSX 扩展将 Ethereum 用作 C2",
+          "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/"
+        }
+      ],
+      "summary": "Unit 42披露，攻击者在Open VSX发布16个仿冒常用Solidity扩展的恶意插件；插件能正常执行代码检查，同时在macOS、Linux和Windows建立持久化。Windows样本从攻击者控制的以太坊智能合约读取下一阶段载荷网址，再从JPEG中提取木马并直接载入内存；移除前累计安装量超过20万，但研究者认为该数字可能受到机器人下载虚增。",
+      "impact": "判断：开发者安装这类插件可能使组织源码、云密钥和其他凭据暴露；链上合约可通过交易更新载荷地址，且无法像传统域名服务器那样直接下线，因此依赖插件签名、来源核验和终端行为监控更重要。",
+      "researchApplications": "可研究智能合约作为恶意软件控制面时的链上监测、开发工具扩展的供应链溯源，以及链上地址变更与端点行为之间的关联检测。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接关联智能合约、区块链安全及软件供应链：事件具体展示了以太坊合约被滥用于动态控制恶意载荷，但不涉及共识层受攻击。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "无本地同一行动前序。Unit 42称相关扩展于2026年4月调查启动时已从Open VSX移除；本期首次公开其16个扩展、跨操作系统持久化和以太坊合约C2细节。"
+      }
+    },
+    {
+      "id": "2026-12-15-03",
+      "date": "2026-12-15",
+      "rank": 3,
+      "title": "CertiK 年度统计：2026 年截至 12 月 14 日 Web3 安全损失达 96.2 亿美元",
+      "tags": [
+        "blockchain",
+        "crypto",
+        "wallets",
+        "smart-contracts"
+      ],
+      "keywords": [
+        "年度损失",
+        "签名系统",
+        "钱包密钥"
+      ],
+      "focus": "损失总额被单一巨额事件显著拉高，但剔除年度最大案后仍上升约三分之一，托管和签名流程风险突出。",
+      "sourceNote": "数据来自区块链安全公司CertiK于2026年12月15日发布的Hack3D年度报告，统计截止12月14日。该公司记录850起事件、约96.16亿美元毛损失；这是行业安全厂商自有数据库的统计，涵盖范围和损失估值口径由其定义，且包括后来冻结或追回的资金。报告纳入的Binance单案占约66.4%，其归因依据为FBI说法。",
+      "sources": [
+        {
+          "name": "CertiK Hack3D：2026 年度报告",
+          "url": "https://www.certik.com/certik-report/hack3d/certik-hack3d-2026-report"
+        },
+        {
+          "name": "Decrypt：对 CertiK 年度统计的报道",
+          "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
+        }
+      ],
+      "summary": "CertiK在12月15日发布的年度报告统计，截至12月14日，2026年Web3安全事件共850起、毛损失约96.16亿美元；其中约63.9亿美元来自10月Binance事件，约占总额三分之二。即使分别剔除2026年Binance案和2025年Bybit案，报告统计的损失仍从2025年的24.1亿美元升至2026年截至12月14日的32.3亿美元，增幅约33.9%；毛损失包含后来被冻结或追回的资金，且是厂商自有统计口径。",
+      "impact": "判断：报告提示风险不只在合约漏洞，也集中在交易签名系统、内部审批、钱包密钥和第三方依赖；年度总额受极端单案影响很大，不能直接视为最终全年损失或独立审计的全行业估值。",
+      "researchApplications": "可研究交易签名与用户意图的一致性验证、多方审批和密钥隔离、跨链资金追踪，以及冻结／追回措施对损失统计的影响。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接关联智能合约、钱包与跨链安全：报告讨论大额资产转移、签名系统失守及多链追踪，并提供需谨慎解释的年度事件数据。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "无本地年度报告前序。报告覆盖2026年1月1日至12月14日，包含10月Binance事件；本期新增全年阶段性损失统计，并非新发生的单日攻击。"
+      }
+    }
+  ]
+}
