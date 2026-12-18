@@ -29,7 +29,7 @@
     return a;
   };
   const counts = data.tagCounts;
-  const usedTags = Object.keys(data.taxonomy).filter(tag => counts[tag]);
+  const usedTags = Object.keys(data.taxonomy).filter(tag => counts[tag] || tag === 'formal-verification');
   async function setFilters(next) { filters = { ...filters, item: '', ...next }; pageNumber = 1; await render(true); }
   function chooseTag(tag) {
     setFilters({ view: filters.view === 'favorites' ? 'favorites' : 'all', date: 'all', tags: filters.tags.includes(tag) ? filters.tags.filter(value => value !== tag) : [...filters.tags, tag] });

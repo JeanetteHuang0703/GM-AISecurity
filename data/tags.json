@@ -78,5 +78,9 @@
   "regulation": {
     "label": "监管",
     "description": "监管报告、准入与行业规则"
+  },
+  "formal-verification": {
+    "label": "形式化验证",
+    "description": "Lean 4、Mathlib、TLA+、TLC、TLAPS、定理证明、模型检测及协议和合约验证"
   }
 }
