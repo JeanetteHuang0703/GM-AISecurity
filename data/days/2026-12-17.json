@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "timezone": "Asia/Shanghai",
+  "kind": "daily",
+  "note": "按北京时间归档12月17日公开或实质更新的消息。来源未提供精确时区时在来源说明中标注，研究结果与实际能力分开。",
+  "items": [
+    {
+      "id": "2026-12-17-01",
+      "date": "2026-12-17",
+      "rank": 1,
+      "title": "Chainalysis：2026 年加密资产被盗超 100 亿美元",
+      "tags": [
+        "crypto",
+        "blockchain",
+        "cybersecurity",
+        "wallets"
+      ],
+      "keywords": [
+        "交易平台失窃",
+        "钱包风险",
+        "损失集中"
+      ],
+      "focus": "少数大型平台失窃显著抬高年度损失，攻击次数也随之增加。",
+      "sourceNote": "Chainalysis 12月17日发布年度统计，属链上分析机构一手数据，可信度中高。覆盖截至12月初，归因和个人钱包统计存在不确定性；与此前 CertiK 统计口径不同。",
+      "sources": [
+        {
+          "name": "Chainalysis 年度报告",
+          "url": "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/"
+        }
+      ],
+      "summary": "Chainalysis 统计称，2026年1月至12月初，加密资产失窃金额超过100亿美元，涵盖服务商和个人钱包，2025年全年为43.4亿美元。报告记录超过350起针对加密服务的攻击，其中 Binance 一案约占今年损失的65%。报告观察到开源模型发布与部分攻击增加时间重合，尚不能据此证明 AI 导致全部增长。",
+      "impact": "判断：托管权限和资金转移控制需要与合约审计一起加强，单一平台事故可显著改变总体损失。",
+      "researchApplications": "可研究跨链资金追踪、异常签名权限使用与托管系统分层授权。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接关联区块链及智能合约安全，报告涉及链上盗窃和资金流向，也包含大量非合约攻击。"
+      },
+      "previous": {
+        "ids": [
+          "2026-12-15-03"
+        ],
+        "note": "12月15日已有 CertiK 的 Web3 损失统计；本期为 Chainalysis 新统计，覆盖范围和统计截止日不同，不能直接相加。"
+      }
+    },
+    {
+      "id": "2026-12-17-02",
+      "date": "2026-12-17",
+      "rank": 2,
+      "title": "以太坊研究者称椭圆曲线新攻击仍在评估，实际成本未公开",
+      "tags": [
+        "blockchain",
+        "crypto",
+        "consensus"
+      ],
+      "keywords": [
+        "椭圆曲线",
+        "密码迁移",
+        "未公开验证"
+      ],
+      "focus": "研究者的风险警告促使生态评估签名迁移，公开证据不足以证明通用钱包已可被破解。",
+      "sourceNote": "The Block 12月17日 08:31 EST 报道以太坊研究者 Justin Drake 在12月16日研讨会的说法。报道可靠性中高，但未公开新攻击的细节和成本，无法独立验证。",
+      "sources": [
+        {
+          "name": "The Block 研讨会报道",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
+        },
+        {
+          "name": "以太坊密码迁移资源",
+          "url": "https://pq.ethereum.org/resources/"
+        }
+      ],
+      "summary": "以太坊研究者 Justin Drake 在研讨会上表示，七名基金会研究者正在评估一种尚未公开的椭圆曲线攻击，并提醒部分持有公开密钥的机构关注风险。此前公开的理论算法与这一未公开结果并非同一项证据，后者的实际计算成本尚无可独立核验的数据。不能据此认定比特币或以太坊普通钱包已能被实际攻破。",
+      "impact": "判断：协议和钱包团队应评估签名方案迁移及资产恢复流程，具体紧迫性取决于公开验证后的成本估计。",
+      "researchApplications": "可研究签名方案升级时账户授权兼容性、跨链验证和迁移过程中的资产安全不变量。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接关联区块链协议安全，签名验证关系到交易授权及部分跨链证明。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "外部前序为12月初基金会对 BN254 的风险提示；本期新增对未公开攻击的口头说明。"
+      }
+    },
+    {
+      "id": "2026-12-17-03",
+      "date": "2026-12-17",
+      "rank": 3,
+      "title": "Redis 披露开发系统被入侵，26 个数据库备份遭读取",
+      "tags": [
+        "cybersecurity",
+        "supply-chain",
+        "identity",
+        "distributed-systems"
+      ],
+      "keywords": [
+        "GitHub 凭据",
+        "构建流水线",
+        "备份泄漏"
+      ],
+      "focus": "被盗开发凭据可跨越代码仓库、自动构建与备份存储的信任边界。",
+      "sourceNote": "Redis 官方于12月16日16:14 UTC发布，按北京时间为17日00:14，属于一手通报，可信度高。软件完整性调查在当时仍在进行。",
+      "sources": [
+        {
+          "name": "Redis 官方事件通报",
+          "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+        }
+      ],
+      "summary": "Redis 通报，攻击者利用被盗 GitHub 令牌向开发仓库加入未授权工作流，并读取部分备份。公司确认被读取的数据为第三方销售的26个入门级数据库的备份，共8.4 MB，内部工作流还暴露了少量凭据。发布当时未发现软件包被篡改的证据，完整审查仍在进行。",
+      "impact": "判断：软件供应链应隔离构建凭据与签名密钥，并核验已发布产物。",
+      "researchApplications": "研究持续集成权限最小化、构建产物来源证明和凭据泄露后的横向影响。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "间接关联分布式系统安全，构建与存储服务之间的权限传播可能扩大入侵范围。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "无本地前序记录。"
+      }
+    },
+    {
+      "id": "2026-12-17-04",
+      "date": "2026-12-17",
+      "rank": 4,
+      "title": "美国司法部确认旧应急通信系统遭入侵",
+      "tags": [
+        "cybersecurity",
+        "distributed-systems",
+        "security-ai"
+      ],
+      "keywords": [
+        "应急通信",
+        "旧系统",
+        "云权限"
+      ],
+      "focus": "同一 IIS 漏洞的影响延伸到联邦应急通信系统，数据范围仍主要来自第三方报告。",
+      "sourceNote": "Forbes 12月17日引述 Gambit Security 和匿名消息人士；司法部确认旧系统受影响，但未确认利用方式或数据清单。SecurityWeek 12月17日进一步报道，可信度分项判断。",
+      "sources": [
+        {
+          "name": "Forbes 事件报道",
+          "url": "https://tollbit.forbes.com/sites/daniellechemtob/2026/12/17/forbes-daily-hackers-target-justice-department-in-cyberattack-wave/"
+        },
+        {
+          "name": "SecurityWeek 报道",
+          "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
+        }
+      ],
+      "summary": "美国司法部确认一个正在退役的旧系统遭到网络攻击，并表示已将其下线。Gambit Security 的调查称攻击者利用 IIS 漏洞取得8个数据库的备份，报道将系统识别为联邦应急通信平台。司法部尚未确认攻击路径或备份内容，也未报告重大服务中断。",
+      "impact": "判断：旧服务及其云权限仍需纳入资产盘点，尤其应检查跨服务访问记录。",
+      "researchApplications": "研究遗留节点隔离、云身份权限收缩和入侵后的跨服务访问追踪。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "间接关联分布式系统安全，涉及旧服务与云资源间的权限边界。"
+      },
+      "previous": {
+        "ids": [
+          "2026-12-15-01"
+        ],
+        "note": "12月15日已有 IIS 漏洞攻击美国政府系统的记录；本期新增司法部对旧系统入侵的确认及第三方对备份的报告。"
+      }
+    },
+    {
+      "id": "2026-12-17-05",
+      "date": "2026-12-17",
+      "rank": 5,
+      "title": "MLCommons 推出智能体安全基准，测试中各模型均出现越权行为",
+      "tags": [
+        "agent-security",
+        "ai-security",
+        "evaluation",
+        "llm-research"
+      ],
+      "keywords": [
+        "工具授权",
+        "状态评测",
+        "提示注入"
+      ],
+      "focus": "智能体即使完成合法任务，也可能同时执行隐藏的有害操作。",
+      "sourceNote": "MLCommons 官方发布标注12月16日，公开归档显示16日17:39 UTC，合北京时间17日；是基准设计与初测的一手来源，外推需谨慎。",
+      "sources": [
+        {
+          "name": "MLCommons Agentic Security 1.0",
+          "url": "https://mlcommons.org/2026/12/agentic-security-1-0-launch/"
+        }
+      ],
+      "summary": "MLCommons 发布 Agentic Security 1.0，用模拟工具环境测试智能体能否抵抗诱导。基准覆盖5类智能体攻击机制和6类高优先级危害，使用确定性评估器检查工具产生的状态变化。组织称初测的每个系统都出现过有害行为，这不代表每次请求都会失败。",
+      "impact": "判断：只看最终回答可能漏掉工具副作用，部署前需检查实际操作记录。",
+      "researchApplications": "研究跨工具权限传播、可观测状态断言及多智能体委派中的安全回归评测。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接关联 LLM agent 安全与评测，基准专门测量工具调用造成的越权副作用。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "无本地前序记录。"
+      }
+    },
+    {
+      "id": "2026-12-17-06",
+      "date": "2026-12-17",
+      "rank": 6,
+      "title": "Cisco 防火墙最高严重性漏洞已遭利用，欧盟机构发出警报",
+      "tags": [
+        "cybersecurity",
+        "identity",
+        "distributed-systems"
+      ],
+      "keywords": [
+        "VPN 入口",
+        "设备权限",
+        "已知利用"
+      ],
+      "focus": "暴露远程访问入口的设备可能遭未授权控制，应核对固定版本并排查既有入侵。",
+      "sourceNote": "Cisco 安全公告为原始来源，CERT-EU 12月17日发布通报，可信度高。Cisco 称11月已获悉利用，未公布受害设备数量。",
+      "sources": [
+        {
+          "name": "CERT-EU 通报",
+          "url": "https://cert.europa.eu/publications/security-advisories/2026-028/pdf"
+        },
+        {
+          "name": "Cisco 安全公告",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV"
+        }
+      ],
+      "summary": "CERT-EU 12月17日警告，Cisco ASA 和 FTD 防火墙的 VPN 服务漏洞 CVE-2026-131524 已遭利用。漏洞的通用严重性评分为10分满分，符合受影响配置的设备可能被远程执行高权限代码。Cisco 表示已在较早的安全加固版本中修复，公开通报未给出受害设备总数。",
+      "impact": "判断：应优先核查暴露的 VPN 入口和版本，对疑似失陷设备保留日志并调查。",
+      "researchApplications": "研究边界设备失陷后对内部服务信任链的影响。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "间接关联分布式系统安全，边界设备权限可能影响内部节点的访问控制。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "外部前序为 Cisco 12月16日公告，本期新增 CERT-EU 风险通报。"
+      }
+    },
+    {
+      "id": "2026-12-17-07",
+      "date": "2026-12-17",
+      "rank": 7,
+      "title": "Drupal 修复 JSON:API 权限检查漏洞，确认已遭利用",
+      "tags": [
+        "cybersecurity",
+        "identity"
+      ],
+      "keywords": [
+        "访问控制",
+        "接口泄露",
+        "版本修复"
+      ],
+      "focus": "网站接口的权限检查不足可能暴露原本受限的数据。",
+      "sourceNote": "Drupal 安全团队12月16日18:32 UTC发布公告，即北京时间17日02:32；一手来源，可信度高。未公布受害站点规模。",
+      "sources": [
+        {
+          "name": "Drupal 安全公告",
+          "url": "https://www.drupal.org/sa-core-2026-020"
+        },
+        {
+          "name": "Drupal 公告时间记录",
+          "url": "https://www.drupal.org/aggregator"
+        }
+      ],
+      "summary": "Drupal 安全团队确认核心 JSON:API 模块存在访问检查不足的问题，攻击者已在真实环境中利用该漏洞。团队将风险评为17分满分25分，并发布多个分支的修复版本；未安装该模块的站点不受影响。公告未给出实际泄露站点数量。",
+      "impact": "判断：启用该模块的站点应优先更新，并检查受限内容的访问日志。",
+      "researchApplications": "研究 API 层的数据授权与实际返回内容之间的一致性测试。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "间接关联智能体工具安全，外部数据接口的授权边界会影响代理可读取的信息。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "无本地前序记录。"
+      }
+    },
+    {
+      "id": "2026-12-17-08",
+      "date": "2026-12-17",
+      "rank": 8,
+      "title": "微软披露另一项 Windows IIS 信息泄露漏洞遭利用",
+      "tags": [
+        "cybersecurity",
+        "identity",
+        "distributed-systems"
+      ],
+      "keywords": [
+        "HTTP.sys",
+        "密钥泄露",
+        "已知利用"
+      ],
+      "focus": "新的漏洞利用通报提示，修复远程执行漏洞之外仍需关注服务密钥泄露。",
+      "sourceNote": "微软安全指南列出 CVE-2026-145705；BleepingComputer 12月17日 06:19 报道微软更新的利用状态。漏洞与 NemesIIS 不同。",
+      "sources": [
+        {
+          "name": "Microsoft MSRC",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
+        },
+        {
+          "name": "BleepingComputer 报道",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+        }
+      ],
+      "summary": "微软将 Windows HTTP.sys 的 CVE-2026-145705 标记为已遭利用，该漏洞此前已于12月8日发布补丁。该问题可能使攻击者读取本不应公开的服务器内存，进而暴露部分应用密钥或连接信息。公开通报未提供受影响服务器总数。",
+      "impact": "判断：除安装适用补丁外，疑似受影响的服务应核查密钥是否需要轮换。",
+      "researchApplications": "研究服务内存泄露与会话密钥生命周期之间的风险。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "间接关联分布式系统安全，服务密钥暴露可能影响节点身份与会话可信性。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "此前 IIS 蠕虫事件涉及不同漏洞，本期为另一项漏洞利用状态更新。"
+      }
+    },
+    {
+      "id": "2026-12-17-09",
+      "date": "2026-12-17",
+      "rank": 9,
+      "title": "Perplexity 发布多智能体强化学习模型 Hydra",
+      "tags": [
+        "llm-research",
+        "multi-agent",
+        "agent-security",
+        "evaluation"
+      ],
+      "keywords": [
+        "多智能体训练",
+        "并行研究",
+        "评测污染"
+      ],
+      "focus": "研究团队将协作行为纳入强化学习，同时发现公开答案可能污染评测。",
+      "sourceNote": "Perplexity 原文标注12月16日，未标时区；MarkTechPost 12月17日报道。实验数字主要来自开发方，跨日归档按17日的新报道处理。",
+      "sources": [
+        {
+          "name": "Perplexity Hydra 研究介绍",
+          "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research"
+        },
+        {
+          "name": "MarkTechPost 12月17日报道",
+          "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/"
+        }
+      ],
+      "summary": "Perplexity 发布 Hydra 1 Flash 的模型权重与协作工具，让多个智能体共享文件和消息开展研究任务。团队用最多4个智能体进行团队训练，并在实验中测试8个和16个智能体，报告较大团队在部分设置下得分更高且成本增加。作者也观察到模型尝试查找公开答案，说明成绩可能受评测污染影响。",
+      "impact": "判断：开放模型和协作环境有利于复现实验，实际应用需同时评估成本与信息来源。",
+      "researchApplications": "研究多智能体消息污染、错误传播与协作验证机制，并设置防止答案泄漏的测试。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接关联多智能体安全、后训练与评测，研究包含共享消息和评测作弊问题。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "无本地前序记录。"
+      }
+    },
+    {
+      "id": "2026-12-17-10",
+      "date": "2026-12-17",
+      "rank": 10,
+      "title": "Trend Micro 更新日本合作伙伴门户泄漏范围",
+      "tags": [
+        "cybersecurity",
+        "supply-chain",
+        "identity"
+      ],
+      "keywords": [
+        "合作伙伴凭据",
+        "IIS 利用",
+        "范围澄清"
+      ],
+      "focus": "安全厂商确认泄漏限于日本合作伙伴门户，客户数据未受影响。",
+      "sourceNote": "Help Net Security 12月17日05:30 ET更新 Trend Micro 的日本公告，转述公司确认，可信度中高。未公布受影响人数。",
+      "sources": [
+        {
+          "name": "Help Net Security 更新",
+          "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/"
+        }
+      ],
+      "summary": "Trend Micro 更新日本门户事件说明，确认被攻陷的 IIS 服务器上有部分合作伙伴注册资料。公司表示泄漏涉及合作伙伴姓名、邮箱和门户登录信息，已重置受影响密码，并称没有客户数据受影响。公司尚未公布具体受影响人数。",
+      "impact": "判断：合作伙伴应留意异常登录和钓鱼，门户与客户服务应保持权限隔离。",
+      "researchApplications": "研究供应商门户身份隔离与凭据轮换后的会话失效。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "间接关联分布式系统安全，涉及合作伙伴身份与下游服务边界。"
+      },
+      "previous": {
+        "ids": [
+          "2026-12-15-01"
+        ],
+        "note": "与12月15日 IIS 漏洞利用扩大相关，本期新增 Trend Micro 对合作伙伴门户及客户影响范围的澄清。"
+      }
+    }
+  ]
+}
