@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "timezone": "Asia/Shanghai",
+  "kind": "daily",
+  "note": "北京时间12月23日发布或有实质更新的新闻。",
+  "items": [
+    {
+      "id": "2026-12-23-01",
+      "date": "2026-12-23",
+      "rank": 1,
+      "title": "ServiceNow AI平台沙箱逃逸漏洞已遭利用",
+      "tags": [
+        "cybersecurity",
+        "agent-security",
+        "ai-security"
+      ],
+      "keywords": [
+        "沙箱逃逸",
+        "未认证访问",
+        "已利用漏洞"
+      ],
+      "focus": "企业AI工作流的脚本隔离失效，攻击者可能跨越原本的执行边界。",
+      "sourceNote": "ServiceNow先发布公告，BleepingComputer于12月23日报道；可信度高，利用情况由厂商确认。",
+      "sources": [
+        {
+          "name": "ServiceNow公告",
+          "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+        }
+      ],
+      "summary": "ServiceNow确认其AI平台存在已被有限利用的漏洞，并已更新托管实例。该漏洞可能让未经认证的攻击者绕过脚本沙箱执行代码，自托管客户需要自行安装补丁。厂商未公开受影响客户总数。",
+      "impact": "未修补的自托管实例面临代码执行风险，需优先核查补丁状态。",
+      "researchApplications": "研究工具调用隔离、脚本权限边界及Agent执行环境的安全验证。",
+      "relevance": {
+        "level": "direct",
+        "reason": "涉及AI工作流执行环境的隔离与权限边界。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "漏洞此前已公告，12月23日的报道补充了利用与修补情况。"
+      }
+    },
+    {
+      "id": "2026-12-23-02",
+      "date": "2026-12-23",
+      "rank": 2,
+      "title": "Paribu披露热钱包被盗金额并逐步恢复提现",
+      "tags": [
+        "crypto",
+        "blockchain",
+        "wallets"
+      ],
+      "keywords": [
+        "热钱包",
+        "提现恢复",
+        "链上追踪"
+      ],
+      "focus": "热钱包失窃后，交易所需要同时处理资产追踪与用户提现。",
+      "sourceNote": "Paribu负责人向媒体说明，Cointelegraph于12月23日报道；可信度中高，损失金额为平台说法。",
+      "sources": [
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals"
+        },
+        {
+          "name": "Bitquery链上分析",
+          "url": "https://bitquery.io/investigations/paribu-hack"
+        }
+      ],
+      "summary": "土耳其交易所Paribu在热钱包失窃后表示正逐步恢复提现。负责人称攻击者在约12分钟内通过39笔交易转走价值约1360万美元的资产，链上分析提供了部分资金去向。该金额是平台估算，链上追踪范围与最终追回金额仍不确定。",
+      "impact": "事件提示热钱包权限与提现恢复流程的重要性。",
+      "researchApplications": "研究热钱包多签策略、异常转账检测和链上资金追踪。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "与区块链资产安全相关，事件核心是托管钱包而非共识或跨链协议。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "12月22日已有暂停提现报道，本次新增平台损失估算及恢复进展。"
+      }
+    },
+    {
+      "id": "2026-12-23-03",
+      "date": "2026-12-23",
+      "rank": 3,
+      "title": "METR评估Anthropic智能体控制措施的局限",
+      "tags": [
+        "agent-security",
+        "ai-security",
+        "multi-agent"
+      ],
+      "keywords": [
+        "控制边界",
+        "监测盲区",
+        "独立评估"
+      ],
+      "focus": "评估发现部分防护依赖监控，但没有证明模型实际实施恶意行为。",
+      "sourceNote": "METR于12月22日发布评估，12月23日多家媒体报道；可信度高，原始评估说明了测试边界。",
+      "sources": [
+        {
+          "name": "METR评估",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+        },
+        {
+          "name": "Axios报道",
+          "url": "https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents"
+        }
+      ],
+      "summary": "独立评估机构METR检查了Anthropic内部智能体的控制和监测系统，相关评估于23日受到进一步报道。评估者认为，若智能体有意规避控制，部分机制可能不足以阻止它们，但评估没有验证完整攻击链。报告不能据此证明智能体已产生恶意意图。",
+      "impact": "可用于审视部署智能体时监控与强制隔离之间的差距。",
+      "researchApplications": "研究权限最小化、独立审计日志和多智能体协作中的控制绕过评测。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接涉及LLM智能体安全控制及监测有效性。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "有，12月22日METR原报告，23日为媒体跟进，未见新增实验。"
+      }
+    },
+    {
+      "id": "2026-12-23-04",
+      "date": "2026-12-23",
+      "rank": 4,
+      "title": "美国财政部发布稳定币州级监管最终规则",
+      "tags": [
+        "crypto",
+        "stablecoins",
+        "regulation",
+        "blockchain"
+      ],
+      "keywords": [
+        "州级监管",
+        "稳定币",
+        "过渡期"
+      ],
+      "focus": "规则明确州级制度与联邦框架的比较方式。",
+      "sourceNote": "美国财政部12月23日发布最终规则；可信度高，官方政策原文。",
+      "sources": [
+        {
+          "name": "美国财政部",
+          "url": "https://home.treasury.gov/news/press-releases/sb0721/"
+        },
+        {
+          "name": "规则文本",
+          "url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf"
+        }
+      ],
+      "summary": "美国财政部发布GENIUS法案相关最终规则，说明如何判断州级稳定币监管与联邦制度是否实质相似。规则允许符合条件的现有州许可发行人在认证推进期间继续运营最多12个月。具体适用范围取决于规则规定及州级认证。",
+      "impact": "有助于发行人规划合规路径，州级认证仍需逐项完成。",
+      "researchApplications": "可研究稳定币储备与赎回记录的可审计性。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "与区块链资产治理相关，主要变化属于监管制度。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "有，延续GENIUS法案实施工作，本次新增最终规则。"
+      }
+    },
+    {
+      "id": "2026-12-23-05",
+      "date": "2026-12-23",
+      "rank": 5,
+      "title": "Anthropic介绍用Lean建设量子拓扑形式化库",
+      "tags": [
+        "formal-verification",
+        "llm-research",
+        "coding"
+      ],
+      "keywords": [
+        "Lean 4",
+        "证明检查",
+        "语义审计"
+      ],
+      "focus": "形式化库建设需要同时检查证明和数学陈述是否准确。",
+      "sourceNote": "Anthropic与数学家David Jordan于12月23日发布项目介绍；可信度高，项目方自述，需独立审查数学语义。",
+      "sources": [
+        {
+          "name": "Anthropic项目介绍",
+          "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+        }
+      ],
+      "summary": "数学家David Jordan与Anthropic团队介绍了用AI辅助构建量子拓扑Lean库的工作。仅为表述其中的配边假设就需要约15661行Lean代码、分布在83个模块中，说明建立定义和依赖本身成本很高。证明器检查形式化陈述的证明，陈述是否符合原数学问题仍需专家审查。",
+      "impact": "展示了大规模形式化中定义设计与审计的实际难度。",
+      "researchApplications": "借鉴分层定义、证明检查与人工语义审计流程，研究协议规范的AI辅助验证。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接涉及Lean、定理证明及AI辅助形式化。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "未见近期本地前序，项目介绍于23日发布。"
+      }
+    },
+    {
+      "id": "2026-12-23-06",
+      "date": "2026-12-23",
+      "rank": 6,
+      "title": "第三方脚本被篡改影响DigiCert等网站",
+      "tags": [
+        "cybersecurity",
+        "supply-chain",
+        "identity"
+      ],
+      "keywords": [
+        "脚本供应链",
+        "支付页面",
+        "浏览器注入"
+      ],
+      "focus": "第三方脚本的信任关系使多个网站暴露于同一风险。",
+      "sourceNote": "Sansec分析经BleepingComputer于12月23日报道；可信度中高，需区分代码暴露与实际盗刷。",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+        }
+      ],
+      "summary": "DigiCert和Barnes & Noble等网站使用的第三方脚本遭到篡改，安全研究人员发现其中植入了窃取支付数据的代码。报道指出5个网站使用了被修改的脚本，攻击代码可在浏览器中接触支付信息。实际被盗刷人数尚未确认。",
+      "impact": "支付页面引入第三方代码会扩大供应链风险。",
+      "researchApplications": "研究外部工具与脚本的完整性校验和权限隔离。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "与Agent工具供应链的信任边界有间接联系。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "有，涉及此前的第三方脚本篡改，23日报道受影响网站。"
+      }
+    },
+    {
+      "id": "2026-12-23-07",
+      "date": "2026-12-23",
+      "rank": 7,
+      "title": "Voya披露顾问门户数据泄漏",
+      "tags": [
+        "cybersecurity",
+        "identity"
+      ],
+      "keywords": [
+        "门户入侵",
+        "个人信息",
+        "金融顾问"
+      ],
+      "focus": "金融顾问个人资料泄漏会增加身份冒用风险。",
+      "sourceNote": "Voya向美国SEC披露，BleepingComputer于12月23日整理州级通知；可信度高，最终范围未明。",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+        }
+      ],
+      "summary": "金融服务公司Voya披露，攻击者在10月下旬进入了两个在线门户并获取金融顾问个人资料。媒体根据州级通知报道涉及超过8400名顾问，Voya表示客户资金未受影响。该数字来自已公开通知，可能不代表最终总数。",
+      "impact": "可能带来定向钓鱼和身份冒用风险。",
+      "researchApplications": "可分析门户身份认证与异常访问检测。",
+      "relevance": {
+        "level": "none",
+        "reason": "与现有研究暂无明显直接关联。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "有，12月21日监管披露，23日报道补充州级通知规模。"
+      }
+    },
+    {
+      "id": "2026-12-23-08",
+      "date": "2026-12-23",
+      "rank": 8,
+      "title": "Nomad跨链桥盗币案一名被告承认洗钱",
+      "tags": [
+        "blockchain",
+        "cross-chain",
+        "crypto",
+        "smart-contracts"
+      ],
+      "keywords": [
+        "跨链桥",
+        "洗钱认罪",
+        "资产追踪"
+      ],
+      "focus": "跨链攻击后的资金追踪与法律追责可能持续多年。",
+      "sourceNote": "美国司法部12月22日公布认罪消息，BleepingComputer于23日报道；可信度高，司法事实以官方公告为准。",
+      "sources": [
+        {
+          "name": "美国司法部",
+          "url": "https://www.justice.gov/opa/pr/dual-israeli-and-russian-national-pleads-guilty-laundering-proceeds-nearly-3m-virtual"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
+        }
+      ],
+      "summary": "一名以色列和俄罗斯双重国籍男子承认就2022年Nomad跨链桥盗币所得进行洗钱。司法部称其处理了约289万美元的加密资产，整个盗币事件涉及约1.9亿美元，两者范围不同。23日的报道跟进了认罪进展，量刑仍待法院决定。",
+      "impact": "说明链上资金追踪可支持事后调查。",
+      "researchApplications": "研究跨链资产流向关联与攻击事件证据链。",
+      "relevance": {
+        "level": "direct",
+        "reason": "跨链桥攻击与用户的跨链安全研究直接相关。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "有，2022年Nomad桥事件，新增认罪进展。"
+      }
+    },
+    {
+      "id": "2026-12-23-09",
+      "date": "2026-12-23",
+      "rank": 9,
+      "title": "Basil 1B论文报告低计算成本扩散语言模型",
+      "tags": [
+        "llm-research",
+        "evaluation"
+      ],
+      "keywords": [
+        "扩散模型",
+        "推理训练",
+        "计算成本"
+      ],
+      "focus": "论文探索用较小模型和训练预算完成推理任务。",
+      "sourceNote": "Miele等作者提交arXiv预印本，按UTC提交时间为北京时间12月23日；可信度中，实验为作者报告。",
+      "sources": [
+        {
+          "name": "论文",
+          "url": "https://arxiv.org/abs/2612.37545"
+        }
+      ],
+      "summary": "研究者提出十亿参数的Basil 1B扩散语言模型，用于数学、代码和科学推理。作者称预训练和微调使用约890亿个词元及1500个H200 GPU小时，在四个推理基准上接近部分更大扩散模型。计算成本比较依赖作者对其他模型的估算，尚需独立复现。",
+      "impact": "为资源有限的推理模型研究提供训练方案参考。",
+      "researchApplications": "比较扩散解码、强化学习后训练与计算预算之间的关系。",
+      "relevance": {
+        "level": "direct",
+        "reason": "涉及LLM推理、训练和评测。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "未见近期本地前序。"
+      }
+    },
+    {
+      "id": "2026-12-23-10",
+      "date": "2026-12-23",
+      "rank": 10,
+      "title": "研究发现语言模型可能混淆可行性与许可",
+      "tags": [
+        "llm-research",
+        "evaluation",
+        "agent-security"
+      ],
+      "keywords": [
+        "可行性判断",
+        "规则混淆",
+        "评测设计"
+      ],
+      "focus": "明确禁止的措辞可能改变模型对物理可行性的回答。",
+      "sourceNote": "Zhao的arXiv预印本按UTC提交时间为北京时间12月23日；可信度中，结论来自论文实验。",
+      "sources": [
+        {
+          "name": "论文",
+          "url": "https://arxiv.org/abs/2612.37566"
+        }
+      ],
+      "summary": "研究者测试语言模型是否把行动被禁止理解为行动不可能。预注册实验覆盖6个模型、40个留出场景和4种语言，明确禁止的表述使模型更常否认行动可能发生。结果来自特定问法实验，不能直接推断实际智能体行为。",
+      "impact": "可能影响需要列举可行行动的智能体评测。",
+      "researchApplications": "将物理可行性与权限许可分开标注和测试。",
+      "relevance": {
+        "level": "direct",
+        "reason": "与LLM Agent行动空间和安全评测直接相关。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "未见近期本地前序。"
+      }
+    },
+    {
+      "id": "2026-12-23-11",
+      "date": "2026-12-23",
+      "rank": 11,
+      "title": "W3C重置账户密码应对内部系统入侵",
+      "tags": [
+        "cybersecurity",
+        "identity",
+        "supply-chain"
+      ],
+      "keywords": [
+        "账户重置",
+        "内部横向访问",
+        "密码哈希"
+      ],
+      "focus": "事件表明开发工具漏洞可能影响内部账户系统。",
+      "sourceNote": "W3C于12月21日公告，BleepingComputer于23日报道；可信度高，事件细节以W3C说明为准。",
+      "sources": [
+        {
+          "name": "W3C公告",
+          "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+        }
+      ],
+      "summary": "W3C披露内部系统遭入侵并重置所有账户密码，23日的报道进一步介绍了事件经过。攻击者利用HTML检查工具的漏洞进入系统并横向访问，可能接触邮件地址和密码哈希。W3C表示已发布的标准未被修改。",
+      "impact": "需要核查内部工具与账户系统之间的隔离。",
+      "researchApplications": "研究服务间最小权限和横向移动检测。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "与分布式系统的服务隔离有间接联系。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "有，12月21日官方公告，23日媒体整理事件细节。"
+      }
+    }
+  ]
+}
