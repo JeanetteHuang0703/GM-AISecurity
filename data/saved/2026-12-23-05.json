@@ -1,5 +1,40 @@
 {
   "schemaVersion": 1,
   "id": "2026-12-23-05",
-  "sourceRevision": "975df022071b8e7d18435c1cd097702c910ffafb"
+  "sourceRevision": "975df022071b8e7d18435c1cd097702c910ffafb",
+  "item": {
+    "id": "2026-12-23-05",
+    "date": "2026-12-23",
+    "rank": 5,
+    "title": "Anthropic介绍用Lean建设量子拓扑形式化库",
+    "tags": [
+      "formal-verification",
+      "llm-research",
+      "coding"
+    ],
+    "keywords": [
+      "Lean 4",
+      "证明检查",
+      "语义审计"
+    ],
+    "focus": "形式化库建设需要同时检查证明和数学陈述是否准确。",
+    "sourceNote": "Anthropic与数学家David Jordan于12月23日发布项目介绍；可信度高，项目方自述，需独立审查数学语义。",
+    "sources": [
+      {
+        "name": "Anthropic项目介绍",
+        "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+      }
+    ],
+    "summary": "数学家David Jordan与Anthropic团队介绍了用AI辅助构建量子拓扑Lean库的工作。仅为表述其中的配边假设就需要约15661行Lean代码、分布在83个模块中，说明建立定义和依赖本身成本很高。证明器检查形式化陈述的证明，陈述是否符合原数学问题仍需专家审查。",
+    "impact": "展示了大规模形式化中定义设计与审计的实际难度。",
+    "researchApplications": "借鉴分层定义、证明检查与人工语义审计流程，研究协议规范的AI辅助验证。",
+    "relevance": {
+      "level": "direct",
+      "reason": "直接涉及Lean、定理证明及AI辅助形式化。"
+    },
+    "previous": {
+      "ids": [],
+      "note": "未见近期本地前序，项目介绍于23日发布。"
+    }
+  }
 }

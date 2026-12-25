@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-24",
+  "timezone": "Asia/Shanghai",
+  "kind": "daily",
+  "note": "北京时间12月24日发布、报道或有实质更新的新闻，按重要程度排序。",
+  "items": [
+    {
+      "id": "2026-12-24-01",
+      "date": "2026-12-24",
+      "rank": 1,
+      "title": "Onyx称拦截XCN异常转出，跨链桥暂停",
+      "tags": [
+        "crypto",
+        "cross-chain",
+        "blockchain"
+      ],
+      "keywords": [
+        "XCN",
+        "桥接暂停",
+        "资金追回"
+      ],
+      "focus": "链上转移规模与实际损失需要区分。",
+      "sourceNote": "Odaily于北京时间12月24日23:37报道Onyx声明；平台自述可信度中等，实际损失待核实。",
+      "sources": [
+        {
+          "name": "Odaily",
+          "url": "https://www.odaily.com.cn/zh-CN/newsflash/550894"
+        },
+        {
+          "name": "Onyx社区声明",
+          "url": "https://community.onyx.org/t/the-funds-are-safe/3889"
+        },
+        {
+          "name": "ChainCatcher",
+          "url": "https://www.chaincatcher.com/en/article/2315307"
+        }
+      ],
+      "summary": "Onyx表示，XCN代币发生异常转移后，团队暂停了桥接服务并尝试拦截资金。团队称已拦截相关资金的99.85%，并计划赔偿确认的剩余损失。该比例来自项目方，链上转移的名义金额不能直接视为实际损失。",
+      "impact": "桥接中断影响跨链流动性，赔偿规模仍待核实。",
+      "researchApplications": "研究跨链提款限额、异常交易拦截与资产守恒验证。",
+      "relevance": {
+        "level": "direct",
+        "reason": "涉及跨链资产转移及桥接安全。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "暂无已归档的同一事件。"
+      }
+    },
+    {
+      "id": "2026-12-24-02",
+      "date": "2026-12-24",
+      "rank": 2,
+      "title": "PaperCut披露在野攻击并预告修复",
+      "tags": [
+        "cybersecurity",
+        "ai-security"
+      ],
+      "keywords": [
+        "打印管理",
+        "零日攻击",
+        "AI辅助"
+      ],
+      "focus": "厂商报告针对联网服务的攻击，AI参与程度仍依赖其调查。",
+      "sourceNote": "PaperCut安全公告12月24日发布；厂商一手来源可信度高，攻击细节及AI归因有限。",
+      "sources": [
+        {
+          "name": "PaperCut公告",
+          "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+        }
+      ],
+      "summary": "PaperCut称其NG和MF打印管理服务器遭到针对性攻击，并计划在12月29日发布修复。厂商表示攻击链使用了AI生成的内容，但公开公告没有给出可独立核验的完整过程。目前没有可靠的受害服务器数量。",
+      "impact": "暴露在公网的部署需要优先评估临时防护并安排升级。",
+      "researchApplications": "评估AI生成攻击步骤的检测与多阶段攻击关联。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "与AI辅助攻防相关，尚无证据表明自主智能体参与。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "未发现已归档的同一事件。"
+      }
+    },
+    {
+      "id": "2026-12-24-03",
+      "date": "2026-12-24",
+      "rank": 3,
+      "title": "Butter跨链路由器旧授权遭利用",
+      "tags": [
+        "crypto",
+        "cross-chain",
+        "smart-contracts"
+      ],
+      "keywords": [
+        "代币授权",
+        "旧路由器",
+        "跨链"
+      ],
+      "focus": "停用的路由器仍可能保有用户授权。",
+      "sourceNote": "Unchained于12月24日报道，引用链上安全监测；可信度中高，金额为初步估算。",
+      "sources": [
+        {
+          "name": "Unchained",
+          "url": "https://unchainedcrypto.com/butter-network-tells-users-to-revoke-router-approvals-after-exploit-put-at-over-3-million/"
+        },
+        {
+          "name": "Gridinsoft",
+          "url": "https://blog.gridinsoft.com/butter-network-hack-router-v3/"
+        }
+      ],
+      "summary": "Butter Network提醒用户撤销旧Router V3的代币授权，此前该路由器相关资金被转走。链上监测估计损失超过300万美元，涉及多个网络，授权允许合约代用户转移代币。具体漏洞机制及最终损失仍需确认。",
+      "impact": "旧合约停用后仍可能形成持续资产风险。",
+      "researchApplications": "分析授权生命周期、跨链路由权限与合约退役验证。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接涉及智能合约授权和跨链路由。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "暂无已归档的同一事件。"
+      }
+    },
+    {
+      "id": "2026-12-24-04",
+      "date": "2026-12-24",
+      "rank": 4,
+      "title": "KFC日本披露云服务相关数据泄露调查",
+      "tags": [
+        "cybersecurity",
+        "identity"
+      ],
+      "keywords": [
+        "云服务",
+        "个人信息",
+        "预付卡"
+      ],
+      "focus": "潜在影响范围与已确认泄露人数必须分开。",
+      "sourceNote": "日本KFC于12月23日公告，24日媒体继续报道；企业公告可信度高，人数是调查上限。",
+      "sources": [
+        {
+          "name": "日本KFC公告",
+          "url": "https://japan.kfc.co.jp/news_release/8208"
+        },
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/"
+        }
+      ],
+      "summary": "日本KFC披露，第三方云服务相关事件可能导致会员信息外泄，已阻断相关访问路径。24日的报道指出，调查涉及最多1745万名会员的记录范围，部分预付卡信息也可能受影响。该数字是潜在范围，实际被获取的人数尚未确认。",
+      "impact": "可能需要用户检查账户和卡片异常，企业仍在核查影响。",
+      "researchApplications": "研究第三方访问隔离及凭据泄露后的权限收缩。",
+      "relevance": {
+        "level": "none",
+        "reason": "暂无与既有研究方向直接相关的证据。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "23日已有企业公告，24日为媒体跟进。"
+      }
+    },
+    {
+      "id": "2026-12-24-05",
+      "date": "2026-12-24",
+      "rank": 5,
+      "title": "微软发布Windows SMB签名漏洞缓解建议",
+      "tags": [
+        "cybersecurity",
+        "distributed-systems"
+      ],
+      "keywords": [
+        "SMB签名",
+        "中间人",
+        "临时缓解"
+      ],
+      "focus": "协议签名协商问题可能削弱连接完整性。",
+      "sourceNote": "微软安全公告及BleepingComputer于24日报道；一手公告可信度高，补丁状态以厂商为准。",
+      "sources": [
+        {
+          "name": "Microsoft MSRC",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+        },
+        {
+          "name": "Samba",
+          "url": "https://www.samba.org/samba/security/CVE-2026-126983.html"
+        }
+      ],
+      "summary": "微软针对Windows文件共享协议SMB的签名问题公布了临时缓解措施，正式修复仍在开发。攻击者需要能够干预网络流量，特定签名协商条件下可能破坏消息完整性。公开资料未确认在野利用规模。",
+      "impact": "使用相关协议的组织应核对配置并跟踪补丁。",
+      "researchApplications": "研究协议协商降级和消息认证的形式化安全条件。",
+      "relevance": {
+        "level": "direct",
+        "reason": "与分布式系统通信协议安全直接相关。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "Samba此前披露相关问题，24日新增Windows缓解信息。"
+      }
+    },
+    {
+      "id": "2026-12-24-06",
+      "date": "2026-12-24",
+      "rank": 6,
+      "title": "Aave启用动态借款速率限制",
+      "tags": [
+        "crypto",
+        "smart-contracts",
+        "blockchain"
+      ],
+      "keywords": [
+        "借款限速",
+        "风险控制",
+        "链上治理"
+      ],
+      "focus": "动态额度可限制短时提款速度，不能消除漏洞。",
+      "sourceNote": "Aave治理提案和链上执行为一手证据，可信度高；Unchained报道解释影响。",
+      "sources": [
+        {
+          "name": "Aave治理提案",
+          "url": "https://app.aave.com/governance/v3/proposal/?proposalId=563"
+        },
+        {
+          "name": "Unchained",
+          "url": "https://unchainedcrypto.com/aave-caps-borrowing-bursts-at-15-million-per-asset-after-binance-hackers-rapid-draw/"
+        }
+      ],
+      "summary": "Aave在以太坊V3核心市场启用了动态借款限制，以降低异常快速借款带来的风险。每种资产的新增借款额度按现有债务比例调整，设置约60万美元下限和1500万美元上限，并按时间补充额度。该机制限制借款速度，无法保证阻止所有攻击。",
+      "impact": "可降低部分攻击的短时资金抽取能力，也可能限制正常借款。",
+      "researchApplications": "验证借款限额在价格变化和跨市场组合下的安全边界。",
+      "relevance": {
+        "level": "direct",
+        "reason": "涉及链上借贷合约的风险控制逻辑。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "与此前Binance相关借贷异常有关，新增内容为Aave限速启用。"
+      }
+    },
+    {
+      "id": "2026-12-24-07",
+      "date": "2026-12-24",
+      "rank": 7,
+      "title": "MongoDB运维管理器密码重置漏洞受到关注",
+      "tags": [
+        "cybersecurity",
+        "identity"
+      ],
+      "keywords": [
+        "身份验证",
+        "密码重置",
+        "权限提升"
+      ],
+      "focus": "账户名规范化不一致可能绕过重置保护。",
+      "sourceNote": "CVE记录22日公开，BleepingComputer于24日详细报道；漏洞记录可信度高，未确认实际利用。",
+      "sources": [
+        {
+          "name": "CVE记录",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-155101"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+        }
+      ],
+      "summary": "MongoDB Ops Manager的账户处理缺陷受到安全媒体关注，攻击者在特定配置下可能重置管理员密码。问题涉及用户名大小写处理不一致，漏洞评分为9.8分，满分10分。修复版本包括8.0.29和9.0.3，公开信息未确认在野利用。",
+      "impact": "可导致数据库管理平台被接管，应检查版本和注册配置。",
+      "researchApplications": "检验身份标识规范化与授权状态的一致性。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "涉及分布式基础设施管理面的身份安全。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "22日已有漏洞记录，24日新增媒体技术解读。"
+      }
+    },
+    {
+      "id": "2026-12-24-08",
+      "date": "2026-12-24",
+      "rank": 8,
+      "title": "H2WA基准测试网页智能体面对冲突指令的行为",
+      "tags": [
+        "agent-security",
+        "llm-research",
+        "evaluation"
+      ],
+      "keywords": [
+        "网页智能体",
+        "规则冲突",
+        "安全评测"
+      ],
+      "focus": "真实网站任务中的规则冲突暴露模型执行边界。",
+      "sourceNote": "作者预印本12月24日北京时间公开；研究结果尚需独立复现。",
+      "sources": [
+        {
+          "name": "论文 H2WA",
+          "url": "https://arxiv.org/abs/2612.39754"
+        }
+      ],
+      "summary": "研究者发布H2WA基准，测试网页智能体遇到用户要求与约束冲突时如何行动。测试覆盖15个真实网站的283项任务，比较了10个模型，表现最佳者仍在约四分之一的冲突请求中违反规则。结果限于论文设计的任务与判定标准。",
+      "impact": "显示网页代理部署前需要针对规则冲突测试。",
+      "researchApplications": "构建工具权限约束和冲突指令的可复现评测。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接对应单智能体安全与评测。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "论文为新公开研究。"
+      }
+    },
+    {
+      "id": "2026-12-24-09",
+      "date": "2026-12-24",
+      "rank": 9,
+      "title": "智能体评测裁判可能误判任务完成情况",
+      "tags": [
+        "agent-security",
+        "evaluation",
+        "llm-research"
+      ],
+      "keywords": [
+        "评测裁判",
+        "误判",
+        "基准可靠性"
+      ],
+      "focus": "自动判分器的误差会影响智能体能力排序。",
+      "sourceNote": "作者预印本12月24日北京时间公开；实验结论受测试集与人工判定方法限制。",
+      "sources": [
+        {
+          "name": "Fidian论文",
+          "url": "https://arxiv.org/abs/2612.39507"
+        }
+      ],
+      "summary": "研究者检查了智能体基准的自动判分结果，并与人工参与的判定流程比较。论文报告，所测判分器拒绝了约31%的有效结果，并接受了约20%的无效结果，这两个比例分别以有效和无效结果为分母。错误率不能直接推广到所有评测。",
+      "impact": "评测结果可能同时低估正确完成和高估错误完成。",
+      "researchApplications": "设计带人工复核的判分器校准与置信区间。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接涉及LLM智能体评测可信度。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "论文为新公开研究。"
+      }
+    },
+    {
+      "id": "2026-12-24-10",
+      "date": "2026-12-24",
+      "rank": 10,
+      "title": "Mathformer研究用工具流程生成Lean证明",
+      "tags": [
+        "formal-verification",
+        "llm-research",
+        "agent-security"
+      ],
+      "keywords": [
+        "Lean",
+        "证明生成",
+        "工具反馈"
+      ],
+      "focus": "机器检查反馈可帮助生成可编译证明，语义对应仍需审查。",
+      "sourceNote": "作者12月23日提交预印本，12月24日被索引收录；未经过同行评审。",
+      "sources": [
+        {
+          "name": "论文",
+          "url": "https://arxiv.org/abs/2612.39160"
+        },
+        {
+          "name": "ArxivSignals索引",
+          "url": "https://arxivsignals.io/explore?keywords=ai-agents"
+        }
+      ],
+      "summary": "研究者提出Mathformer，用多个工具步骤将数学论证转为Lean可检查的证明。论文报告，在所选任务上严格编译通过率比同模型单次调用高44个百分点。编译通过只证明形式化陈述在给定假设下成立，原文与形式化陈述是否一致仍需检查。",
+      "impact": "为自动形式化提供实验依据，实际工程适用性仍需验证。",
+      "researchApplications": "比较证明生成流程的语义保真度、假设审计和内核检查结果。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接涉及Lean机器检查与AI辅助证明。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "12月23日提交，24日索引收录。"
+      }
+    }
+  ]
+}
