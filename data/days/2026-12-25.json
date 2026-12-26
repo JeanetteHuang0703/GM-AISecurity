@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-25",
+  "timezone": "Asia/Shanghai",
+  "kind": "daily",
+  "note": "北京时间12月25日新公告、实质更新及重要研究工程报道。",
+  "items": [
+    {
+      "id": "2026-12-25-01",
+      "date": "2026-12-25",
+      "rank": 1,
+      "title": "Coinbase确认入金处理漏洞导致公司资金被盗",
+      "tags": [
+        "crypto",
+        "cybersecurity",
+        "blockchain"
+      ],
+      "keywords": [
+        "入金记账",
+        "资金隔离",
+        "链上追踪"
+      ],
+      "focus": "异常转出金额与交易所确认的损失尚不能画等号。",
+      "sourceNote": "Coinbase于12月25日声明，The Hacker News当日转述；公司确认漏洞，链上金额为分析者估计，可信度分层。",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+        },
+        {
+          "name": "Coinbase声明报道",
+          "url": "https://www.coindaro.com/coinbase-deposit-bug-corporate-cash/"
+        }
+      ],
+      "summary": "Coinbase表示，攻击者利用入金处理漏洞取得了部分公司资金，漏洞现已修复。链上分析者追踪到约8000万至8600万美元的异常转出，但Coinbase没有确认这些转账全部来自该漏洞，也未公布实际损失。公司称客户资金和账户未受影响。",
+      "impact": "交易所的入金记账与链上资产核对值得优先审查，实际财务影响仍不明确。",
+      "researchApplications": "验证链上确认、内部记账与提款之间的资产守恒不变量。",
+      "relevance": {
+        "level": "direct",
+        "reason": "涉及链上资产与分布式记账一致性。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "未见本地同一事件前序。"
+      }
+    },
+    {
+      "id": "2026-12-25-02",
+      "date": "2026-12-25",
+      "rank": 2,
+      "title": "Adminer修复登录前代码执行漏洞，容器镜像更新需核查",
+      "tags": [
+        "cybersecurity",
+        "supply-chain",
+        "identity"
+      ],
+      "keywords": [
+        "登录前漏洞",
+        "容器镜像",
+        "数据库管理"
+      ],
+      "focus": "密码验证前连接数据库，使登录保护无法覆盖该路径。",
+      "sourceNote": "Adminer维护者12月25日发布安全公告，The Hacker News核查镜像；一手公告可信度高，镜像状态为当时观察。",
+      "sources": [
+        {
+          "name": "Adminer安全公告",
+          "url": "https://github.com/vrana/adminer/security/advisories/GHSA-ppcf-545x-q33p"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+        }
+      ],
+      "summary": "Adminer发布6.3.4，修复数据库管理登录页在特定环境下可被未登录者利用的问题。维护者给出9.8分的漏洞严重度评分，满分10分；风险涉及安装了相应PostgreSQL驱动等组件的部署。媒体核查时官方容器最新标签仍指向旧版，尚无公开在野攻击报告。",
+      "impact": "公开暴露的管理界面应核查实际镜像版本和访问边界。",
+      "researchApplications": "研究身份验证前的输入处理与部署版本一致性。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "涉及分布式系统管理面的认证边界。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "本次为新公开的修复公告。"
+      }
+    },
+    {
+      "id": "2026-12-25-03",
+      "date": "2026-12-25",
+      "rank": 3,
+      "title": "Debian系Anacron后门获Ubuntu修复公告",
+      "tags": [
+        "cybersecurity",
+        "supply-chain"
+      ],
+      "keywords": [
+        "软件供应链",
+        "隐藏后门",
+        "本地提权"
+      ],
+      "focus": "伪装成校验功能的改动长期留在软件包中。",
+      "sourceNote": "Google研究员24日通过邮件公开发现；Ubuntu于25日发布修复通知，可信度高。",
+      "sources": [
+        {
+          "name": "Google研究员披露",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+        },
+        {
+          "name": "Ubuntu安全公告",
+          "url": "https://ubuntu.com/security/notices/USN-9926-1"
+        }
+      ],
+      "summary": "Google研究员发现Linux定时任务工具Anacron的代码中藏有后门，Ubuntu在25日发布了修复公告。受影响的上游版本为2.3-46至2.3-53，后门仅在本地文件匹配特定哈希时执行其内容，可能取得管理员权限。Ubuntu列出的受影响版本为26.10，尚无公开证据确认后门已被使用。",
+      "impact": "供应链审查需要关注看似安全加固的变更，受影响系统应更新。",
+      "researchApplications": "研究安全补丁语义差异检测与维护者变更审计。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "与分布式基础设施的软件供应链安全间接相关。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "24日披露，25日新增Ubuntu修复版本2.3-50ubuntu1.1。"
+      }
+    },
+    {
+      "id": "2026-12-25-04",
+      "date": "2026-12-25",
+      "rank": 4,
+      "title": "wolfSSL证书验证绕过问题公开，修复未分配专用CVE",
+      "tags": [
+        "cybersecurity",
+        "identity",
+        "distributed-systems"
+      ],
+      "keywords": [
+        "双向认证",
+        "证书信任",
+        "会话恢复"
+      ],
+      "focus": "认证状态在特定配置下可能被错误复用。",
+      "sourceNote": "研究员通过oss-security于25日UTC公开细节，The Hacker News报道；复现为研究员测试，可信度中高。",
+      "sources": [
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+        },
+        {
+          "name": "研究员披露整理",
+          "url": "https://www.rescana.com/post/wolfssl-client-certificate-mtls-authentication-bypass-no-cve-upgrade-5-9-6-now"
+        }
+      ],
+      "summary": "研究员公开了wolfSSL的三种客户端证书认证绕过情形，并在启用客户端证书验证的nginx集成中测试。相关修复已进入5.9.4和5.9.6，但三项问题没有各自的CVE编号。默认未开启客户端证书验证的nginx配置不属于上述测试条件。",
+      "impact": "仅依赖CVE清单可能漏掉需要升级的认证库问题。",
+      "researchApplications": "验证证书信任状态与会话恢复的安全不变量。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接涉及分布式通信身份认证。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "25日公开技术细节，修复版本此前已发布。"
+      }
+    },
+    {
+      "id": "2026-12-25-05",
+      "date": "2026-12-25",
+      "rank": 5,
+      "title": "Ant开放Ling-3.3-flash多模态模型权重",
+      "tags": [
+        "llm-research",
+        "evaluation",
+        "agent-security"
+      ],
+      "keywords": [
+        "开放权重",
+        "混合专家",
+        "长上下文"
+      ],
+      "focus": "模型卡报告同规模模型的评测改善，实际效果取决于任务和部署。",
+      "sourceNote": "inclusionAI模型卡25日公开；参数和成绩来自发布方，独立复现情况有限。",
+      "sources": [
+        {
+          "name": "inclusionAI模型卡",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+        }
+      ],
+      "summary": "蚂蚁集团团队发布可处理文本、图像和视频的Ling-3.3-flash模型。模型卡称其共有5600亿参数，每个生成片段约启用250亿参数，在同版Artificial Analysis综合指数上从上一代的30分升至41分。部分任务使用了不同评测工具，成绩仍需结合具体设置理解。",
+      "impact": "开放权重便于复现实验，但综合分数不足以证明智能体部署安全。",
+      "researchApplications": "评估长上下文工具调用中的权限遵循和提示注入鲁棒性。",
+      "relevance": {
+        "level": "direct",
+        "reason": "对应LLM能力、评测及智能体安全研究。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "上一代Ling-3.2-flash为比较基线。"
+      }
+    },
+    {
+      "id": "2026-12-25-06",
+      "date": "2026-12-25",
+      "rank": 6,
+      "title": "Binance Wallet设立跨链桥安全援助计划",
+      "tags": [
+        "crypto",
+        "cross-chain",
+        "smart-contracts"
+      ],
+      "keywords": [
+        "跨链桥",
+        "风险援助",
+        "第三方责任"
+      ],
+      "focus": "钱包提供有限的事后支持，不能替代桥协议安全控制。",
+      "sourceNote": "Binance Wallet于25日官方账号公告；一手政策信息可信度高，具体赔付规则待发布。",
+      "sources": [
+        {
+          "name": "Binance Wallet公告",
+          "url": "https://www.binance.com/en/square/post/402703378714676"
+        },
+        {
+          "name": "Crypto.news",
+          "url": "https://crypto.news/binance-wallet-1m-bridge-protection-plan/"
+        }
+      ],
+      "summary": "Binance Wallet宣布为其正式集成的第三方跨链桥安全事件设立援助计划。初始预算为100万美元，仅针对符合条件的直接资产损失，完整规则和服务商名单尚未公布。计划不保证全额赔偿。",
+      "impact": "可缓解部分用户损失，资金规模和适用条件限制覆盖范围。",
+      "researchApplications": "研究跨链风险披露、授权撤销与损失分配机制。",
+      "relevance": {
+        "level": "direct",
+        "reason": "涉及跨链桥安全与风险承担。"
+      },
+      "previous": {
+        "ids": [
+          "2026-12-24-03"
+        ],
+        "note": "24日Butter路由器事件已归档，本条新增钱包援助计划。"
+      }
+    },
+    {
+      "id": "2026-12-25-07",
+      "date": "2026-12-25",
+      "rank": 7,
+      "title": "SBI宣布开放日元稳定币外部转账",
+      "tags": [
+        "crypto",
+        "blockchain",
+        "smart-contracts"
+      ],
+      "keywords": [
+        "日元稳定币",
+        "以太坊",
+        "外部转账"
+      ],
+      "focus": "稳定币将从平台内部流通扩展至公开链。",
+      "sourceNote": "SBI集团25日发布公告；一手计划可信度高，实际开放以实施为准。",
+      "sources": [
+        {
+          "name": "SBI公告",
+          "url": "https://www.sbigroup.co.jp/news/2026/1225_16818.html"
+        }
+      ],
+      "summary": "SBI集团宣布，日元稳定币JPYSC计划从2027年1月6日起支持通过以太坊向外部钱包转账。公司称截至12月24日发行余额达325亿日元，其中包含借贷余额。初期仅支持以太坊主网，错误地址或网络可能造成无法追回的损失。",
+      "impact": "扩大可组合的支付场景，同时增加链上转账操作风险。",
+      "researchApplications": "分析稳定币转账、托管边界和跨系统结算一致性。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "与链上资产系统及智能合约应用间接相关。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "此前6月已在平台内部提供，本次新增外部流通计划。"
+      }
+    },
+    {
+      "id": "2026-12-25-08",
+      "date": "2026-12-25",
+      "rank": 8,
+      "title": "vHarness公开智能体运行内核的形式化验证工程",
+      "tags": [
+        "formal-verification",
+        "agent-security",
+        "distributed-systems"
+      ],
+      "keywords": [
+        "异步安全",
+        "Verus",
+        "工具权限"
+      ],
+      "focus": "对运行时控制层设立可检查的不变量，可约束部分异步竞态。",
+      "sourceNote": "论文12月13日提交，25日Pandaily报道开源工程；实验由作者报告，可信度取决于证明假设与集成。",
+      "sources": [
+        {
+          "name": "论文",
+          "url": "https://arxiv.org/abs/2612.20556"
+        },
+        {
+          "name": "工程报道",
+          "url": "https://pandaily.com/sjtu-ipads-vharness-formally-verified-agent-microkernel-veridsh-open-source"
+        },
+        {
+          "name": "veriDSH代码",
+          "url": "https://github.com/vharness/veriDSH"
+        }
+      ],
+      "summary": "上海交大等团队介绍vHarness，并公开基于它的DeepSeek Harness实现，用于约束智能体异步执行时的控制状态。论文称两种集成共通过17719项上游测试，阻止了63个所测失败场景，验证使用Rust与Verus。证明依赖内核及宿主模型的假设，并不保证模型决策本身安全。",
+      "impact": "工程为智能体运行时的权限撤销和回调隔离提供可审查实现。",
+      "researchApplications": "研究取消操作、迟到回调与工具权限的组合不变量。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接结合智能体安全、并发系统与形式化验证。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "论文13日已公开，25日新增开源工程报道。"
+      }
+    },
+    {
+      "id": "2026-12-25-09",
+      "date": "2026-12-25",
+      "rank": 9,
+      "title": "Lean形式化工作覆盖直觉主义逻辑的多种语义",
+      "tags": [
+        "formal-verification",
+        "llm-research"
+      ],
+      "keywords": [
+        "Lean 4",
+        "逻辑语义",
+        "公理审计"
+      ],
+      "focus": "证明检查结果需要结合陈述和公理依赖一起阅读。",
+      "sourceNote": "Jaden Wong于25日发布形式化预印本；作者报告编译与公理审计，未经独立同行评审。",
+      "sources": [
+        {
+          "name": "形式化预印本",
+          "url": "https://hexagonmath.org/pdf/2612.07545v1"
+        }
+      ],
+      "summary": "Jaden Wong发布自包含的Lean 4直觉主义命题逻辑形式化，涵盖证明规则及语义的可靠性与完备性。作者称30个审计声明在Lean 4.37.1下编译通过，未使用未完成证明标记。该结果依赖所列标准公理，尚需独立检查形式化陈述是否符合原意。",
+      "impact": "可作为逻辑规范和证明依赖审计的参考。",
+      "researchApplications": "研究协议逻辑形式化中的公理依赖与语义映射。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接涉及Lean定理证明和形式化语义。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "未见本地同一工作前序。"
+      }
+    }
+  ]
+}
