@@ -21,7 +21,7 @@
         "链上追踪"
       ],
       "focus": "异常转出金额与交易所确认的损失尚不能画等号。",
-      "sourceNote": "Coinbase于12月25日声明，The Hacker News当日转述；公司确认漏洞，链上金额为分析者估计，可信度分层。",
+      "sourceNote": "Coinbase于12月25日声明，The Hacker News当日转述；26日BleepingComputer报道链上追踪进展。公司确认漏洞，链上金额为分析者估计，可信度分层。",
       "sources": [
         {
           "name": "The Hacker News",
@@ -30,9 +30,13 @@
         {
           "name": "Coinbase声明报道",
           "url": "https://www.coindaro.com/coinbase-deposit-bug-corporate-cash/"
+        },
+        {
+          "name": "BleepingComputer 26日追踪",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
         }
       ],
-      "summary": "Coinbase表示，攻击者利用入金处理漏洞取得了部分公司资金，漏洞现已修复。链上分析者追踪到约8000万至8600万美元的异常转出，但Coinbase没有确认这些转账全部来自该漏洞，也未公布实际损失。公司称客户资金和账户未受影响。",
+      "summary": "Coinbase表示，攻击者利用入金处理漏洞取得了部分公司资金，漏洞现已修复。链上分析者追踪到约8000万至8600万美元的异常转出，但Coinbase没有确认这些转账全部来自该漏洞，也未公布实际损失。26日研究者Darcy称约604,095 USDC转往Bybit的六个充值地址并协调冻结，冻结情况尚未获交易所独立确认。",
       "impact": "交易所的入金记账与链上资产核对值得优先审查，实际财务影响仍不明确。",
       "researchApplications": "验证链上确认、内部记账与提款之间的资产守恒不变量。",
       "relevance": {
