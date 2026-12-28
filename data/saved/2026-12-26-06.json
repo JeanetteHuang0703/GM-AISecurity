@@ -1,5 +1,44 @@
 {
   "schemaVersion": 1,
   "id": "2026-12-26-06",
-  "sourceRevision": "5ec1ad730efbe2cf79c164faab5fbe55f7b24d6f"
+  "sourceRevision": "5ec1ad730efbe2cf79c164faab5fbe55f7b24d6f",
+  "item": {
+    "id": "2026-12-26-06",
+    "date": "2026-12-26",
+    "rank": 6,
+    "title": "GPU翻译层项目报告TLA+与Lean联合验证",
+    "keywords": [
+      "模型检测",
+      "Lean 4",
+      "并发不变量"
+    ],
+    "tags": [
+      "formal-verification",
+      "distributed-systems",
+      "coding"
+    ],
+    "focus": "项目将并发设计建模与证明检查结合，覆盖范围取决于模型。",
+    "sourceNote": "项目作者26日在TLA+社区自述并链接源码；一手项目说明可查，独立验证程度有限。",
+    "sources": [
+      {
+        "name": "项目源码",
+        "url": "https://github.com/dfdgsdfg/dxmt9"
+      },
+      {
+        "name": "作者说明",
+        "url": "https://www.reddit.com/r/tlaplus/comments/1ytwq3d/using_490_tlatlc_configs_111_safety_18_liveness/"
+      }
+    ],
+    "summary": "GPU翻译层项目dxmt9的作者报告使用TLA+模型检测和Lean 4检查部分并发设计。作者列出490组TLC配置，包括111组安全性、18组活性和361组反例配置，用于检查环形队列等模型。配置通过或产生预期反例不等于整个实现已获端到端证明，尚未独立复核。",
+    "impact": "可供参考的工程案例，证据强度取决于模型与实现的对应关系。",
+    "researchApplications": "比较有限状态模型、反例测试与Lean证明之间的规格一致性。",
+    "relevance": {
+      "level": "direct",
+      "reason": "直接涉及形式化验证和分布式并发安全。"
+    },
+    "previous": {
+      "ids": [],
+      "note": "本地未见同一项目记录。"
+    }
+  }
 }

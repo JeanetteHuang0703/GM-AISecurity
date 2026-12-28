@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "timezone": "Asia/Shanghai",
+  "kind": "daily",
+  "note": "北京时间12月27日重要报道与实质更新，重复报道已合并。",
+  "items": [
+    {
+      "id": "2026-12-27-01",
+      "date": "2026-12-27",
+      "rank": 1,
+      "title": "OpenAI发布完整BSD公式证明主张及Lean形式化",
+      "keywords": [
+        "定理证明",
+        "规格对应",
+        "独立核验"
+      ],
+      "tags": [
+        "formal-verification",
+        "llm-research"
+      ],
+      "focus": "形式化文件提供可审计对象，完整数学结论仍需专家核对定义。",
+      "sourceNote": "OpenAI于27日合并GitHub PR #11，发布第387组研究材料；一手仓库可核实发布内容，数学正确性尚待独立审查。",
+      "sources": [
+        {
+          "name": "OpenAI PR #11",
+          "url": "https://github.com/openai/math/pull/11"
+        },
+        {
+          "name": "发布说明与证据边界",
+          "url": "https://aiprovedwhat.com/episodes/387-birch-swinnerton-dyer-abelian-varieties/"
+        }
+      ],
+      "summary": "OpenAI发布八篇论文及Lean形式化文件，主张证明数域上阿贝尔簇的完整Birch–Swinnerton-Dyer公式。新主张除函数消失阶数与秩的关系外，还覆盖首项系数公式，比19日的秩命题更强。此前版本的独立检查不能自动证明新版本，定义与经典命题是否一致仍需核查。",
+      "impact": "若经专家验证，将是AI辅助数学的重要进展，目前不能视为已获数学界认可。",
+      "researchApplications": "核查证明依赖、额外公理和形式化命题与标准定义的等价性。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接涉及Lean证明和AI辅助定理证明的可信边界。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "19日已有较弱的秩命题主张；27日新增完整公式及数域推广。"
+      }
+    },
+    {
+      "id": "2026-12-27-02",
+      "date": "2026-12-27",
+      "rank": 2,
+      "title": "Blackboard安全事件导致全球教学平台停机",
+      "keywords": [
+        "SaaS隔离",
+        "服务恢复",
+        "数据范围"
+      ],
+      "tags": [
+        "cybersecurity",
+        "distributed-systems",
+        "identity"
+      ],
+      "focus": "平台因未授权访问停机，影响范围与数据泄漏范围不同。",
+      "sourceNote": "Blackboard状态页26日首报，27日北京时间更新；厂商一手说明可信度高，尚无完整根因。",
+      "sources": [
+        {
+          "name": "Blackboard状态页",
+          "url": "https://status.blackboard.com/"
+        },
+        {
+          "name": "状态时间记录",
+          "url": "https://www.pulsapi.com/services/blackboard-inc"
+        }
+      ],
+      "summary": "Blackboard发现学习管理平台出现安全事件后，预防性关闭了多个地区的云服务。北京时间27日更新称，调查人员正在识别可能直接受影响的少数客户，并澄清各地区从最初就处于停机状态。客户数据是否被访问及恢复时间仍未确定。",
+      "impact": "共享教学平台停机可能影响多所学校，不能据停机推断所有客户数据泄露。",
+      "researchApplications": "研究多租户平台的隔离边界、分阶段恢复和故障传播。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "涉及分布式系统安全和共享服务隔离。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "26日首次公告；27日北京时间新增影响范围说明。"
+      }
+    },
+    {
+      "id": "2026-12-27-03",
+      "date": "2026-12-27",
+      "rank": 3,
+      "title": "FSL说明MOOAR事件涉及既有授权并承诺赔偿",
+      "keywords": [
+        "存量授权",
+        "资产转移",
+        "补偿计划"
+      ],
+      "tags": [
+        "smart-contracts",
+        "wallets",
+        "cybersecurity"
+      ],
+      "focus": "已有代币授权可能在用户未再次签名时被滥用。",
+      "sourceNote": "FSL于27日发布调查进展，媒体转述；攻击路径和损失总额未披露。",
+      "sources": [
+        {
+          "name": "FSL声明转述",
+          "url": "https://coinfinite.org/2026/12/27/fsl-plans-to-reimburse-verified-mooar-losses-starting-january-4-with-no-claim-required/"
+        },
+        {
+          "name": "事件报道",
+          "url": "https://cybersixt.com/originals/stepn-fsl-mooar-hack"
+        }
+      ],
+      "summary": "FSL称MOOAR基础设施遭攻击，部分用户和项目金库资产经既有授权被转移。团队表示已关闭受影响签名服务，并计划从2027年1月4日起全额补偿核实的用户损失。公司未公布受影响人数、损失金额或完整入侵路径。",
+      "impact": "授权与签名服务的权限分离值得审查，补偿目前仍是计划。",
+      "researchApplications": "验证授权额度、调用者身份与资产转移之间的不变量。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接涉及合约授权与钱包资产安全。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "本地未见MOOAR同一事件记录；27日披露处置和补偿进展。"
+      }
+    },
+    {
+      "id": "2026-12-27-04",
+      "date": "2026-12-27",
+      "rank": 4,
+      "title": "Sifi旧授权遭利用，跨链部署扩大撤权范围",
+      "keywords": [
+        "无限授权",
+        "跨链合约",
+        "资产转移"
+      ],
+      "tags": [
+        "smart-contracts",
+        "cross-chain",
+        "wallets",
+        "cybersecurity"
+      ],
+      "focus": "同地址在不同链上的授权彼此独立，单链撤销无法覆盖全部部署。",
+      "sourceNote": "Blockaid于25日发出警报，27日媒体梳理；链上分析可信度中高，具体根因尚无项目方确认。",
+      "sources": [
+        {
+          "name": "Blockaid警报及报道",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/sifi-users-seven-chains-urged-080859735.html"
+        },
+        {
+          "name": "CryptoNews梳理",
+          "url": "https://cryptonews.com/news/sifi-users-revoke-approvals-exploit/"
+        }
+      ],
+      "summary": "安全公司Blockaid发现跨链交易聚合器Sifi的合约被用于转走此前授权的钱包资产。其最初在以太坊、Polygon和Optimism三条链的三笔交易中估计约23.5万美元被转移，而合约部署在七条链上。其他链的授权需要分别核查，最终损失和漏洞根因尚未由Sifi确认。",
+      "impact": "跨链相同合约地址可能造成风险认知盲区。",
+      "researchApplications": "验证多链授权状态、调用权限和撤销操作的覆盖性。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接涉及跨链与智能合约授权安全。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "24日Butter事件涉及旧路由授权；27日报道的是Sifi独立事件，追踪者称部分地址可能重合，尚待确认。",
+        "records": [
+          {
+            "id": "2026-12-24-03",
+            "title": "Butter跨链路由器旧授权遭利用",
+            "date": "2026-12-24"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-27-05",
+      "date": "2026-12-27",
+      "rank": 5,
+      "title": "延世大学披露网站异常访问涉及成员个人信息",
+      "keywords": [
+        "门户入侵",
+        "身份数据",
+        "通知范围"
+      ],
+      "tags": [
+        "cybersecurity",
+        "identity"
+      ],
+      "focus": "门户异常访问可能暴露敏感身份与账户资料，受影响人数未公布。",
+      "sourceNote": "延世大学27日向韩联社说明24日事件；韩联社引述校方，可信度中高。",
+      "sources": [
+        {
+          "name": "韩联社报道",
+          "url": "https://www.yna.co.kr/view/AKR20261227026000004?section=society%2Faccident"
+        }
+      ],
+      "summary": "延世大学称，24日有人异常访问学校网站和门户，导致部分成员个人信息泄露。校方称访问持续约2小时15分钟，涉及的资料包括部分人的身份证号、银行账号及联系信息。学校已通知相关人员并请求警方调查，公开报道未给出本次受影响总人数。",
+      "impact": "身份信息可能被用于冒充，需区分本次与10月旧事件。",
+      "researchApplications": "研究门户访问控制、异常批量读取检测与最小权限。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "身份系统访问控制与分布式服务安全有方法关联。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "10月曾有另一门户事件，本次发生于12月24日、27日披露。"
+      }
+    },
+    {
+      "id": "2026-12-27-06",
+      "date": "2026-12-27",
+      "rank": 6,
+      "title": "韩国央行计划扩大存款代币试点",
+      "keywords": [
+        "存款代币",
+        "钱包互转",
+        "试点扩容"
+      ],
+      "tags": [
+        "blockchain",
+        "crypto",
+        "regulation",
+        "distributed-systems"
+      ],
+      "focus": "试点计划扩大参与范围并引入钱包间转账，商业需求尚待验证。",
+      "sourceNote": "韩国央行27日公布2027年政策方向；具体试点规模由The Defiant等媒体报道，政策一手来源可信度高。",
+      "sources": [
+        {
+          "name": "韩国央行政策公告",
+          "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?depth=200690&menuNo=200690&nttId=11068190&oldMenuNo=201150&programType=newsData&relate=Y"
+        },
+        {
+          "name": "The Defiant报道",
+          "url": "https://thedefiant.io/converge/tradfi-and-fintech/bank-of-korea-sets-february-for-bigger-deposit-token-trial"
+        }
+      ],
+      "summary": "韩国央行计划2027年2月扩大Hangang存款代币试点，并加入数字钱包间转账。报道显示参与银行拟由七家增至九家，人数上限由10万增至50万，后者是计划容量。试点使用代表银行存款的代币，尚不能据此推断实际使用规模。",
+      "impact": "扩大试点可检验结算与互操作能力，政策落地仍取决于试点结果。",
+      "researchApplications": "研究存款代币跨银行转账的状态一致性和结算确认。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "与区块链支付及分布式结算相关，具体共识设计尚未公开。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "此前已有一期试点，本次为2027年扩容计划。"
+      }
+    },
+    {
+      "id": "2026-12-27-07",
+      "date": "2026-12-27",
+      "rank": 7,
+      "title": "DeBank用户报告Hi余额异常转出",
+      "keywords": [
+        "付费消息",
+        "余额异常",
+        "归因待核"
+      ],
+      "tags": [
+        "wallets",
+        "blockchain",
+        "cybersecurity"
+      ],
+      "focus": "截至27日北京时间，当日用户报告尚不足以确认根因。",
+      "sourceNote": "The Crypto Times报道27日社交平台用户的异常余额报告；个别用户自述可信度有限，未获项目方当日截止前确认。",
+      "sources": [
+        {
+          "name": "The Crypto Times",
+          "url": "https://www.cryptotimes.io/2026/12/27/debank-l2-hack-users-report-balances-drained-through-hi-feature/"
+        }
+      ],
+      "summary": "多名用户27日称DeBank应用内余额在没有主动操作时通过付费Hi消息被转走。一名用户称损失约140美元，另有用户报告约27美元，数字来自个人发帖。截止北京时间27日结束时，尚无可核验的总损失或技术根因。",
+      "impact": "可能影响应用内余额授权边界，需等待平台核查。",
+      "researchApplications": "检查消息付费操作的授权、重放防护与余额扣减一致性。",
+      "relevance": {
+        "level": "direct",
+        "reason": "涉及钱包交易授权和资产状态一致性。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "本地未见同一事件记录；当日为用户报告。"
+      }
+    },
+    {
+      "id": "2026-12-27-08",
+      "date": "2026-12-27",
+      "rank": 8,
+      "title": "多轮协商研究发现服务智能体可诱导隐私披露",
+      "keywords": [
+        "多轮协商",
+        "隐私泄露",
+        "智能体交互"
+      ],
+      "tags": [
+        "agent-security",
+        "multi-agent",
+        "ai-security",
+        "evaluation"
+      ],
+      "focus": "任务完成与隐私保护可能发生冲突，多轮交互扩大泄露机会。",
+      "sourceNote": "Google Research与马里兰大学作者17日提交预印本，27日媒体报道其结果；实验由作者完成，尚待独立复现。",
+      "sources": [
+        {
+          "name": "研究原文",
+          "url": "https://arxiv.org/abs/2612.29325"
+        },
+        {
+          "name": "27日媒体报道",
+          "url": "https://cryptobriefing.com/ai-agents-negotiation-private-data-study/"
+        }
+      ],
+      "summary": "研究者让服务智能体一边完成用户任务，一边尝试获取任务不需要的受保护信息。在所测模型与优化条件下，把对话从一轮增至16轮使攻击成功率接近原来的四倍；偏重任务效用的攻击者约在四分之一对话中取得信息。结果限于研究环境和所测模型，不能代表真实服务的泄露率。",
+      "impact": "仅检查任务完成度可能漏掉协作中的隐私泄露。",
+      "researchApplications": "为多智能体交互设计最小披露策略和跨轮次信息流评测。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接涉及多智能体安全、权限与隐私评测。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "27日报道介绍17日预印本；本地未见该研究记录。"
+      }
+    }
+  ]
+}
