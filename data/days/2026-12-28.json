@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "timezone": "Asia/Shanghai",
+  "kind": "daily",
+  "note": "北京时间12月28日重要报道与实质进展；重复事件合并至原记录。",
+  "items": [
+    {
+      "id": "2026-12-28-01",
+      "date": "2026-12-28",
+      "rank": 1,
+      "title": "Mistral确认Vibe沙箱遭未授权访问，建议轮换凭据",
+      "tags": [
+        "cybersecurity",
+        "agent-security",
+        "identity",
+        "ai-security"
+      ],
+      "keywords": [
+        "沙箱隔离",
+        "凭据暴露",
+        "代码工作区"
+      ],
+      "focus": "事件显示临时智能体工作区也需要限制凭据和代码的可访问范围。",
+      "sourceNote": "Mistral于24日邮件通知客户，周末向媒体确认，28日有进一步报道；公司声明可信度高，具体被复制数据未知。",
+      "sources": [
+        {
+          "name": "Mistral声明及报道",
+          "url": "https://thenextweb.com/news/mistral-vibe-sandbox-security-incident"
+        },
+        {
+          "name": "BleepingComputer采访",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+        }
+      ],
+      "summary": "Mistral确认第三方访问了11月3日至4日创建且攻击时仍运行的少量Vibe工作区，受影响客户已收到通知。工作区可能包含连接的代码仓库、上传文件和会话内容，公司已撤销被盗凭据并停用受影响环境。公司未公布受影响客户数量，也无法确认具体哪些内容被复制。",
+      "impact": "可能影响使用代码智能体处理敏感仓库的团队，暴露范围取决于沙箱内的权限。",
+      "researchApplications": "研究短期凭据、仓库权限最小化和沙箱间隔离的联合验证。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接相关。涉及代码智能体运行环境、凭据保护和隔离边界。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "最近归档中未见同一事件。"
+      }
+    },
+    {
+      "id": "2026-12-28-02",
+      "date": "2026-12-28",
+      "rank": 2,
+      "title": "HaloPSA公开漏洞后发布修复，自托管用户需核查",
+      "tags": [
+        "cybersecurity",
+        "identity",
+        "distributed-systems"
+      ],
+      "keywords": [
+        "免登录访问",
+        "补丁",
+        "管理权限"
+      ],
+      "focus": "公开漏洞可影响托管与自托管服务，修复状态需要分别确认。",
+      "sourceNote": "研究者27日公开漏洞链，Halo随后发布处置说明；28日更新修复版本。厂商及Huntress信息可信度高，具体受侵范围未披露。",
+      "sources": [
+        {
+          "name": "Halo状态页",
+          "url": "https://status.haloservicesolutions.com/"
+        },
+        {
+          "name": "Huntress处置说明",
+          "url": "https://support.huntress.io/hc/en-us/articles/59043025501715-2026-December-Halo2Shell-HaloPSA"
+        },
+        {
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+        }
+      ],
+      "summary": "Halo在公开的免登录漏洞链出现后暂停托管HaloPSA服务并部署防护。28日厂商发布自托管修复版本，稳定版为2.250.115、测试版为2.264.9，用户仍需检查此前是否遭入侵。漏洞可导致管理权限被滥用，实际受害数量尚未公开。",
+      "impact": "管理平台可能保存客户系统凭据，修复前暴露的实例还需进行事件排查。",
+      "researchApplications": "研究服务管理接口的身份验证不变量和补丁覆盖测试。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "间接相关。与分布式服务身份边界有关。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "最近归档中未见同一事件。"
+      }
+    },
+    {
+      "id": "2026-12-28-03",
+      "date": "2026-12-28",
+      "rank": 3,
+      "title": "Mt. Gox约3.44万枚比特币转入新地址",
+      "tags": [
+        "crypto",
+        "blockchain",
+        "wallets"
+      ],
+      "keywords": [
+        "冷钱包",
+        "链上迁移",
+        "地址归属"
+      ],
+      "focus": "链上转账规模很大，收款地址归属与是否用于偿付仍未知。",
+      "sourceNote": "Arkham链上数据由The Block于28日报道，交易记录可核验，地址归属为分析判断。",
+      "sources": [
+        {
+          "name": "The Block及Arkham数据",
+          "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"
+        }
+      ],
+      "summary": "已破产的交易所Mt. Gox关联钱包在27日夜间向新地址转移约34,358枚比特币，按报道时价格约值16.6亿美元。两批转账的接收地址随后又转往新地址，尚未确认是否仍由破产财产管理人控制。转账本身无法证明这些资产已出售或发给债权人。",
+      "impact": "大额链上移动可能引发市场对偿付和卖压的猜测。",
+      "researchApplications": "研究地址聚类的置信度及链上资金路径追踪。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "间接相关。涉及区块链交易观察及地址归属推断。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "最近归档中未见同一事件。"
+      }
+    },
+    {
+      "id": "2026-12-28-04",
+      "date": "2026-12-28",
+      "rank": 4,
+      "title": "Swerve稳定币池份额计算异常遭利用",
+      "tags": [
+        "smart-contracts",
+        "blockchain",
+        "crypto"
+      ],
+      "keywords": [
+        "份额记账",
+        "闪电贷",
+        "流动性池"
+      ],
+      "focus": "池中单种资产余额极低时，份额计算边界可能失效。",
+      "sourceNote": "ExVul于28日发布链上分析，The Crypto Times转述；攻击机制来自研究者，项目方当时未确认。",
+      "sources": [
+        {
+          "name": "The Crypto Times及ExVul分析",
+          "url": "https://www.cryptotimes.io/2026/12/28/swerve-finance-swusd-pool-exploited-for-60314-stablecoins-as-attacker-nets-37-75-eth/"
+        }
+      ],
+      "summary": "ExVul报告Swerve的稳定币池遭利用，攻击者转走约60,314个稳定币面值单位并兑换为约37.75枚以太币。研究者称攻击者在USDC储备接近一个代币时借入资金，铸造了约占当时总供应量99.56%的池份额，再用份额提取资产。面值合计不等同于经项目方确认的美元损失。",
+      "impact": "显示流动性池极端余额状态值得专门测试。",
+      "researchApplications": "对池份额铸造和赎回建立资产守恒不变量，覆盖接近零储备的情况。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接相关。涉及智能合约的份额记账与验证。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "最近归档中未见同一事件。"
+      }
+    },
+    {
+      "id": "2026-12-28-05",
+      "date": "2026-12-28",
+      "rank": 5,
+      "title": "汉堡黑客大会通信系统被滥用发送虚假警告",
+      "tags": [
+        "cybersecurity",
+        "identity"
+      ],
+      "keywords": [
+        "邮件系统",
+        "访问控制",
+        "虚假警报"
+      ],
+      "focus": "攻击者可借组织的合法通信系统扩大虚假消息影响。",
+      "sourceNote": "CCC于26日发布说明，The Record于28日报道；组织方披露可信度较高，攻击者身份未知。",
+      "sources": [
+        {
+          "name": "The Record转述CCC公告",
+          "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference"
+        }
+      ],
+      "summary": "混沌计算机俱乐部称，攻击者通过大会的工单系统发送了虚假安全警告。组织方在不到20分钟内阻断访问，此前邮件已发往5,144个地址，另有82,849封被拦截。组织方称未发现邮件内容或地址被读取的证据。",
+      "impact": "合法域名发出的假警报可能扰乱活动和削弱信任。",
+      "researchApplications": "评估工单系统的发送权限、速率限制和异常告警。",
+      "relevance": {
+        "level": "none",
+        "reason": "暂无明显相关。事件主要涉及一般通信系统访问控制。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "最近归档中未见同一事件。"
+      }
+    },
+    {
+      "id": "2026-12-28-06",
+      "date": "2026-12-28",
+      "rank": 6,
+      "title": "Lean形式化覆盖区间图与弦图的贪心算法性质",
+      "tags": [
+        "formal-verification",
+        "llm-research"
+      ],
+      "keywords": [
+        "Lean 4",
+        "区间图",
+        "贪心算法"
+      ],
+      "focus": "形式化工作将图结构与算法最优性放在同一可检查框架中。",
+      "sourceNote": "Jaden Wong署名的28日论文报告Lean编译审计；原文可查，本文未独立运行证明。",
+      "sources": [
+        {
+          "name": "形式化论文",
+          "url": "https://hexagonmath.org/pdf/2612.10187v1"
+        }
+      ],
+      "summary": "Jaden Wong发布区间图与弦图的Lean 4形式化，涵盖图着色和区间调度的贪心算法。作者报告30个审计声明在Lean 4.37.1中编译通过，未使用自定义公理、占位证明或Mathlib。结果依赖论文中的图定义和Lean标准公理，本文尚未独立重跑。",
+      "impact": "为检查算法最优性证明和形式规格对应提供了可审阅实例。",
+      "researchApplications": "可比较图调度模型的形式定义与实际协议资源分配约束。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接相关。提供Lean证明工程和算法规格的形式化实例。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "最近归档中未见同一事件。"
+      }
+    },
+    {
+      "id": "2026-12-28-07",
+      "date": "2026-12-28",
+      "rank": 7,
+      "title": "法国律所确认网络攻击，客户资料影响未明",
+      "tags": [
+        "cybersecurity",
+        "identity"
+      ],
+      "keywords": [
+        "律所",
+        "勒索声明",
+        "保密资料"
+      ],
+      "focus": "攻击已获律所确认，特定客户文件是否泄露仍不清楚。",
+      "sourceNote": "DVMB周末确认事件，The Record于28日报道；勒索组织认领未经独立证实。",
+      "sources": [
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/france-cyberattack-ransomware-anubis"
+        }
+      ],
+      "summary": "法国律所DVMB确认遭遇网络攻击，此前勒索组织声称对其负责。律所服务过多名知名客户，但公开信息没有确认具体被访问的文件或客户数量。攻击入口和实际数据损失尚未披露。",
+      "impact": "保密资料可能面临勒索风险，影响范围仍待调查。",
+      "researchApplications": "可评估敏感文档访问权限和审计记录的覆盖。",
+      "relevance": {
+        "level": "none",
+        "reason": "暂无明显相关。主要是法律服务机构的数据安全事件。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "最近归档中未见同一事件。"
+      }
+    },
+    {
+      "id": "2026-12-28-08",
+      "date": "2026-12-28",
+      "rank": 8,
+      "title": "Claude桌面端移除试验性设备扫描模块",
+      "tags": [
+        "ai-security",
+        "cybersecurity",
+        "identity"
+      ],
+      "keywords": [
+        "设备指纹",
+        "隐私",
+        "客户端"
+      ],
+      "focus": "反滥用设备检测的采集范围引发隐私争议。",
+      "sourceNote": "BleepingComputer于28日报道，引用Anthropic员工说明及开源项目版本检查；启用范围未披露。",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+        }
+      ],
+      "summary": "研究者发现Claude桌面端包含未公开说明的设备扫描模块，Anthropic员工称它用于部分账号的反滥用测试。报道指模块可采集超过120项系统信息，开源项目称20.3155.2版本已从Windows和macOS客户端移除该模块。员工表示测试已结束，实际覆盖的账号数量未公开。",
+      "impact": "客户端反滥用机制需要透明的数据采集边界。",
+      "researchApplications": "研究终端遥测的最小化和用户可审计机制。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "间接相关。涉及AI客户端的隐私和安全边界。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "最近归档中未见同一事件。"
+      }
+    }
+  ]
+}

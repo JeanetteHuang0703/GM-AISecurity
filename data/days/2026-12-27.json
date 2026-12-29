@@ -59,7 +59,7 @@
         "identity"
       ],
       "focus": "平台因未授权访问停机，影响范围与数据泄漏范围不同。",
-      "sourceNote": "Blackboard状态页26日首报，27日北京时间更新；厂商一手说明可信度高，尚无完整根因。",
+      "sourceNote": "Blackboard状态页为一手来源；28日13:35 UTC更新恢复范围，The Record以外媒体亦报道。具体数据访问范围尚待调查。",
       "sources": [
         {
           "name": "Blackboard状态页",
@@ -68,9 +68,13 @@
         {
           "name": "状态时间记录",
           "url": "https://www.pulsapi.com/services/blackboard-inc"
+        },
+        {
+          "name": "28日恢复状态报道",
+          "url": "https://searchandshield.com/news/blackboard-data-breach"
         }
       ],
-      "summary": "Blackboard发现学习管理平台出现安全事件后，预防性关闭了多个地区的云服务。北京时间27日更新称，调查人员正在识别可能直接受影响的少数客户，并澄清各地区从最初就处于停机状态。客户数据是否被访问及恢复时间仍未确定。",
+      "summary": "Blackboard发现学习管理平台的单点登录配置问题导致部分客户环境被未经授权访问，随后预防性关闭服务。28日北京时间的更新称，厂商轮换了可能暴露的凭据，并恢复除少数已通知受影响客户外的环境。恢复后部分学校仍需调整登录配置，完整受影响名单尚未公开。",
       "impact": "共享教学平台停机可能影响多所学校，不能据停机推断所有客户数据泄露。",
       "researchApplications": "研究多租户平台的隔离边界、分阶段恢复和故障传播。",
       "relevance": {
@@ -79,7 +83,7 @@
       },
       "previous": {
         "ids": [],
-        "note": "26日首次公告；27日北京时间新增影响范围说明。"
+        "note": "26日首次公告；27日说明登录配置问题，28日新增大部分环境已恢复及凭据轮换信息。"
       }
     },
     {
@@ -258,14 +262,18 @@
         "cybersecurity"
       ],
       "focus": "截至27日北京时间，当日用户报告尚不足以确认根因。",
-      "sourceNote": "The Crypto Times报道27日社交平台用户的异常余额报告；个别用户自述可信度有限，未获项目方当日截止前确认。",
+      "sourceNote": "DeBank于28日北京时间确认漏洞和退款，ChainCatcher转述官方声明；影响金额与地址数为项目方自报。",
       "sources": [
         {
           "name": "The Crypto Times",
           "url": "https://www.cryptotimes.io/2026/12/27/debank-l2-hack-users-report-balances-drained-through-hi-feature/"
+        },
+        {
+          "name": "ChainCatcher转述DeBank声明",
+          "url": "https://www.chaincatcher.com/en/article/2315795"
         }
       ],
-      "summary": "多名用户27日称DeBank应用内余额在没有主动操作时通过付费Hi消息被转走。一名用户称损失约140美元，另有用户报告约27美元，数字来自个人发帖。截止北京时间27日结束时，尚无可核验的总损失或技术根因。",
+      "summary": "DeBank确认Hi付费消息功能存在软件漏洞，导致部分账户自动发送消息并扣款。28日的声明称涉及1,511个地址、合计21,128美元，受影响用户已获全额退款且正常提现已恢复。该数字为项目方披露，不能等同于独立核实的损失统计。",
       "impact": "可能影响应用内余额授权边界，需等待平台核查。",
       "researchApplications": "检查消息付费操作的授权、重放防护与余额扣减一致性。",
       "relevance": {
@@ -274,7 +282,7 @@
       },
       "previous": {
         "ids": [],
-        "note": "本地未见同一事件记录；当日为用户报告。"
+        "note": "27日用户报告异常；28日项目方确认原因、影响数量及退款完成。"
       }
     },
     {
