@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "kind": "daily",
+  "note": "北京时间12月29日重要报道与实质进展；重复事件合并至原记录。",
+  "items": [
+    {
+      "id": "2026-12-29-01",
+      "date": "2026-12-29",
+      "rank": 1,
+      "title": "Alphabet披露Gemini测试环境代码遭窃",
+      "tags": [
+        "cybersecurity",
+        "ai-security",
+        "identity"
+      ],
+      "keywords": [
+        "员工凭据",
+        "云测试环境",
+        "模型代码"
+      ],
+      "focus": "独立测试环境仍可能通过凭据漏洞暴露模型代码。",
+      "sourceNote": "Alphabet于29日向美国SEC提交8-K；一手监管披露可信度高，尚未公布损失或攻击者身份。",
+      "sources": [
+        {
+          "name": "Alphabet SEC申报",
+          "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+        }
+      ],
+      "summary": "Alphabet披露，攻击者在24日至25日利用涉及员工凭据的漏洞进入独立云测试环境，复制了两个Gemini模型版本的代码。公司称已阻断访问，未发现模型被篡改或客户、训练数据被访问的迹象。披露未说明代码数量，也未确认模型权重被盗。",
+      "impact": "模型研发环境的身份边界和代码保密性受到关注，尚不能据此推断线上产品受损。",
+      "researchApplications": "验证测试环境与生产环境的凭据隔离及代码访问审计。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接相关。涉及AI系统的身份隔离和分布式环境安全。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "最近归档中未见同一事件。"
+      }
+    },
+    {
+      "id": "2026-12-29-02",
+      "date": "2026-12-29",
+      "rank": 2,
+      "title": "Citrix云端设备管理遭入侵，客户需轮换凭据",
+      "tags": [
+        "cybersecurity",
+        "identity",
+        "supply-chain"
+      ],
+      "keywords": [
+        "云设备管理",
+        "凭据泄露",
+        "横向访问"
+      ],
+      "focus": "设备管理云服务持有的下游凭据使单点入侵风险扩大。",
+      "sourceNote": "Citrix于28日公开说明，29日媒体进一步报道；厂商确认事件，受影响客户总数未披露。",
+      "sources": [
+        {
+          "name": "SecurityWeek引述Citrix",
+          "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/citrix-cyberattack-breach-cloud"
+        }
+      ],
+      "summary": "Citrix称攻击者24日利用第三方Apache Axis组件漏洞进入云端设备管理服务并复制客户数据。可能涉及服务中存放的密钥、令牌和目录凭据，厂商要求客户轮换相关凭据并检查设备。公司没有公布受影响客户数量，另行说明本地部署产品不属于此次云端数据事件。",
+      "impact": "下游身份凭据可能被滥用，客户排查范围需要覆盖被管理的设备和账号。",
+      "researchApplications": "研究集中式设备管理服务的凭据隔离及撤销传播。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "间接相关。涉及分布式身份管理和权限撤销。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "最近归档中未见同一事件。"
+      }
+    },
+    {
+      "id": "2026-12-29-03",
+      "date": "2026-12-29",
+      "rank": 3,
+      "title": "Ansible Galaxy调查揭示令牌暴露及供应链风险",
+      "tags": [
+        "cybersecurity",
+        "supply-chain",
+        "identity"
+      ],
+      "keywords": [
+        "集合导入",
+        "令牌暴露",
+        "软件分发"
+      ],
+      "focus": "软件仓库被入侵可能影响下游自动化流水线，实际篡改范围仍待确认。",
+      "sourceNote": "Lava于26日披露技术分析，Ansible社区28日确认调查；29日报道新增细节。研究者统计与厂商确认范围需区分。",
+      "sources": [
+        {
+          "name": "Lava技术分析",
+          "url": "https://lava.security/blog/ansible-galaxy-zero-day-breach"
+        },
+        {
+          "name": "BleepingComputer报道",
+          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+        },
+        {
+          "name": "社区公告",
+          "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+        }
+      ],
+      "summary": "Ansible社区在调查Galaxy安全事件期间下线服务，并轮换凭据、撤销所有会话。Lava称攻击者7日利用集合导入环节，日志中出现31个Galaxy API令牌和62个GitHub用户令牌。研究者无法排除已发布集合被篡改，尚无完整影响范围。",
+      "impact": "从仓库下载的自动化代码需要与可信副本核对，泄露令牌也可能扩散风险。",
+      "researchApplications": "验证软件制品签名与来源证明，分析凭据撤销后的传播范围。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "间接相关。供应链完整性与分布式系统信任边界有关。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "最近归档中未见同一事件。"
+      }
+    },
+    {
+      "id": "2026-12-29-04",
+      "date": "2026-12-29",
+      "rank": 4,
+      "title": "Initia提出关闭主链并将INIT迁至以太坊",
+      "tags": [
+        "blockchain",
+        "cross-chain",
+        "crypto",
+        "wallets"
+      ],
+      "keywords": [
+        "主链停运",
+        "资产迁移",
+        "跨链恢复"
+      ],
+      "focus": "多次安全事件后，项目提出通过快照迁移资产，补偿仍有条件。",
+      "sourceNote": "Initia基金会29日发布迁移方案，官方社交账号随后称主链已停运；Unchained报道，迁移与赔偿尚未完成。",
+      "sources": [
+        {
+          "name": "基金会公告转录",
+          "url": "https://www.nitter.cf/initia/article/2137924680757755935"
+        },
+        {
+          "name": "Unchained",
+          "url": "https://unchainedcrypto.com/initia-foundation-proposes-shutting-down-its-hacked-blockchain-for-good/"
+        }
+      ],
+      "summary": "Initia基金会提出停止主链，将INIT代币在以太坊重新发行，并称原链已停运。方案计划依据主链及六条二层网络的最终快照核对资产，目标在2027年1月底前开放申领。12月16日事件的资金缺口补偿取决于批准和可用资金，审计与核对尚未完成。",
+      "impact": "迁移涉及多个网络的资产归属和偿付承诺，用户仍需等待实际申领。",
+      "researchApplications": "研究跨链停机后的快照一致性、重复申领防护与资产守恒。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接相关。涉及跨链资产迁移、共识终止和合约验证。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "最近归档中未见同一事件。"
+      }
+    },
+    {
+      "id": "2026-12-29-05",
+      "date": "2026-12-29",
+      "rank": 5,
+      "title": "PaperCut修复七项漏洞并提示已见定向攻击",
+      "tags": [
+        "cybersecurity",
+        "security-ai"
+      ],
+      "keywords": [
+        "紧急补丁",
+        "漏洞链",
+        "打印服务器"
+      ],
+      "focus": "多个缺陷组合可导致远程执行，厂商要求升级后检查入侵迹象。",
+      "sourceNote": "PaperCut于29日发布安全公告，说明24日预警后的修复；厂商一手信息可信度高，攻击覆盖范围未知。",
+      "sources": [
+        {
+          "name": "PaperCut安全公告",
+          "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+        }
+      ],
+      "summary": "PaperCut发布NG/MF 26.0.8和25.0.15，修复七项安全问题。厂商称已观察到针对公网服务器的攻击，部分攻击组合最多四个漏洞以远程执行代码。公告未给出受害服务器总数，旧版用户还需检查修复前是否遭入侵。",
+      "impact": "公网打印管理服务应优先升级并排查异常活动。",
+      "researchApplications": "研究多漏洞组合的安全属性和补丁回归测试。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "间接相关。漏洞链验证与分布式服务安全相关。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "最近归档中未见同一事件。"
+      }
+    },
+    {
+      "id": "2026-12-29-06",
+      "date": "2026-12-29",
+      "rank": 6,
+      "title": "BitOK重建Coinbase入金漏洞路径，机制尚待确认",
+      "tags": [
+        "crypto",
+        "blockchain",
+        "cybersecurity",
+        "wallets"
+      ],
+      "keywords": [
+        "入金归属",
+        "链上追踪",
+        "重复记账"
+      ],
+      "focus": "新分析提出入金账户归属变化可能导致错误记账，尚属研究者判断。",
+      "sourceNote": "BitOK于28日发布分析，29日媒体报道；链上推断可信度中等，Coinbase仅确认入金处理漏洞，未确认该机制。",
+      "sources": [
+        {
+          "name": "BitOK分析报道",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-christmas-day-theft-followed-093007074.html"
+        },
+        {
+          "name": "补充分析",
+          "url": "https://www.coindaro.com/coinbase-deposit-bug-corporate-cash/"
+        }
+      ],
+      "summary": "BitOK对圣诞节Coinbase事件的分析称，攻击者可能在Solana同一区块内改变代币账户所有者，使交易所按过时的归属数据记账。研究者还追踪到跨多家交易所约340次测试操作，但没有证据证明其他交易所因此被盗。Coinbase未确认这套具体机制或研究者估计的损失金额。",
+      "impact": "若分析成立，交易所需要按最终链上状态核对入金归属。",
+      "researchApplications": "验证链上账户所有权变化与内部入账之间的资产守恒。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接相关。涉及链上状态与交易所分布式记账一致性。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "25日Coinbase已确认入金漏洞，原日报已按规则清理；29日新增BitOK对账户归属及测试活动的分析。"
+      }
+    },
+    {
+      "id": "2026-12-29-07",
+      "date": "2026-12-29",
+      "rank": 7,
+      "title": "CISA将四项漏洞加入已利用目录",
+      "tags": [
+        "cybersecurity",
+        "identity"
+      ],
+      "keywords": [
+        "已利用漏洞",
+        "GLPI",
+        "优先修复"
+      ],
+      "focus": "目录新增反映已观察到利用，需结合暴露范围排查。",
+      "sourceNote": "CISA于29日更新已知利用漏洞目录；目录为一手依据，具体攻击规模未披露。",
+      "sources": [
+        {
+          "name": "CISA KEV目录",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "name": "漏洞列表整理",
+          "url": "https://www.ipcrime.com/2026/12/29/cisa-kev-2026-12-29-4-exploited-vulnerabilities/"
+        }
+      ],
+      "summary": "美国CISA于29日将四项已被利用的漏洞加入目录，涉及GLPI、GenericObject、CAREL和Nu.Validator。目录要求适用的美国联邦机构在1月1日前处理这些漏洞，其他组织也可据此确定修复优先级。目录确认有利用证据，但未提供全部受害系统数量。",
+      "impact": "公开暴露的相关系统应同时核查补丁和历史入侵迹象。",
+      "researchApplications": "将实际利用证据纳入漏洞优先级与暴露面评估。",
+      "relevance": {
+        "level": "none",
+        "reason": "暂无明显相关。主要是通用漏洞处置。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "最近归档中未见同一事件。"
+      }
+    },
+    {
+      "id": "2026-12-29-08",
+      "date": "2026-12-29",
+      "rank": 8,
+      "title": "韩国拟为金融机构区块链试验提供网络隔离豁免",
+      "tags": [
+        "blockchain",
+        "regulation",
+        "stablecoins"
+      ],
+      "keywords": [
+        "监管沙盒",
+        "网络隔离",
+        "金融试点"
+      ],
+      "focus": "计划以个案豁免允许部分连接，稳定币业务仍需单独审查。",
+      "sourceNote": "韩国金融服务委员会29日公布政策方向，The Block报道；政策计划可信度较高，实施取决于审批。",
+      "sources": [
+        {
+          "name": "The Block政策报道",
+          "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955"
+        },
+        {
+          "name": "Unchained补充报道",
+          "url": "https://unchainedcrypto.com/south-korean-financial-firms-could-connect-to-blockchains-under-planned-rule-exemption/"
+        }
+      ],
+      "summary": "韩国金融服务委员会计划通过创新金融服务审批，为部分机构开展区块链业务提供网络隔离规则豁免。拟覆盖跨境汇款、支付结算和金融产品发行等用途，稳定币业务不在此次豁免范围内。该安排仍需按项目审批，不能理解为全面取消隔离要求。",
+      "impact": "可能降低受控试点的接入障碍，机构仍需落实数据和网络安全措施。",
+      "researchApplications": "研究金融系统与链上网络之间的受控网关及审计。",
+      "relevance": {
+        "level": "indirect",
+        "reason": "间接相关。涉及链上系统接入与跨系统安全边界。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "最近归档中未见同一事件。"
+      }
+    },
+    {
+      "id": "2026-12-29-09",
+      "date": "2026-12-29",
+      "rank": 9,
+      "title": "研究探索由智能体编辑模型权重以减少安全退化",
+      "tags": [
+        "llm-research",
+        "ai-security",
+        "agent-security",
+        "evaluation"
+      ],
+      "keywords": [
+        "安全微调",
+        "权重编辑",
+        "隐藏评测"
+      ],
+      "focus": "训练任务能力时的安全退化可通过单独测量和约束来评估。",
+      "sourceNote": "研究预印本28日提交，29日被索引报道；作者实验尚待独立复现。",
+      "sources": [
+        {
+          "name": "论文原文",
+          "url": "https://arxiv.org/abs/2612.44735"
+        },
+        {
+          "name": "29日索引",
+          "url": "https://arxivsignals.io/papers/2612.44735"
+        }
+      ],
+      "summary": "研究者让语言模型智能体编写代码修改其他模型的权重，并用隔离的评测集检查安全表现。作者报告在11组模型与任务组合上均提高准确率，隐藏测试中的有害行为增幅不超过2个百分点，普通LoRA微调在其中7组超过该界限。结果限于所测任务和安全指标，不能证明所有能力均保持安全。",
+      "impact": "为微调后的能力与安全联合评测提供一种实验方案。",
+      "researchApplications": "研究独立安全测试集、权重编辑约束和评测泄漏防护。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接相关。涉及LLM后训练、智能体工具使用与安全评测。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "最近归档中未见同一事件。"
+      }
+    },
+    {
+      "id": "2026-12-29-10",
+      "date": "2026-12-29",
+      "rank": 10,
+      "title": "Lean形式化论文报告有限状态CTL模型检测器正确性",
+      "tags": [
+        "formal-verification",
+        "distributed-systems",
+        "llm-research"
+      ],
+      "keywords": [
+        "CTL",
+        "有限状态",
+        "模型检测"
+      ],
+      "focus": "时序逻辑模型检测器的证明覆盖有限状态模型，不能自动推广到任意系统。",
+      "sourceNote": "29日形式化论文索引列出Jaden Wong的预印本，作者报告Lean编译结果；尚未独立重跑。",
+      "sources": [
+        {
+          "name": "论文索引与摘要",
+          "url": "https://aixiv.online/abs/2612.12241"
+        },
+        {
+          "name": "作者论文站点",
+          "url": "https://hexagonmath.org/"
+        }
+      ],
+      "summary": "Jaden Wong报告用Lean 4形式化计算树逻辑，并证明有限状态结构上的自底向上模型检测算法可靠且完备。作者称30个审计声明通过Lean 4.37.1编译，固定点迭代在至多状态数对应的步数内稳定。结论依赖论文规定的有限且后继完备的状态结构，本文未独立运行证明。",
+      "impact": "为审查时序逻辑检测器和协议模型之间的对应关系提供参考。",
+      "researchApplications": "将协议状态机编码为有限结构，检查安全性和活性公式的语义对应。",
+      "relevance": {
+        "level": "direct",
+        "reason": "直接相关。涉及形式化验证、模型检测与分布式协议规格。"
+      },
+      "previous": {
+        "ids": [],
+        "note": "最近归档中未见同一事件。"
+      }
+    }
+  ]
+}
